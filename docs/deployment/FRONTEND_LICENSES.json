@@ -1753,7 +1753,7 @@
   },
   {
     "name": "napi-windows-process-start-time",
-    "version": "1.0.0-rc.1",
+    "version": "0.1.0",
     "scope": "development",
     "license": "MIT"
   },
@@ -2305,7 +2305,7 @@
   },
   {
     "name": "yocto-queue",
-    "version": "1.0.0-rc.1",
+    "version": "0.1.0",
     "scope": "development",
     "license": "MIT"
   },

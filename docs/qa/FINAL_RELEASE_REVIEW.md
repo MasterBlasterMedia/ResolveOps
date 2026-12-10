@@ -38,6 +38,8 @@ Small department/SLA controllers still contain straightforward SQL, some resourc
 
 During validation, test assertions were corrected to wait for responsive chart layout and complete menu unmount before auditing. A repeated-run search assertion now uses its full target title so accumulating synthetic VPN tickets cannot push the expected record off the first page. Accessibility rules were not disabled. A PowerShell recovery helper was corrected to decode problem JSON bytes and test session expiry on the protected ticket route; the application’s actual 503 response was then confirmed.
 
+The final lockfile audit corrected two transitive version labels accidentally changed during the candidate-version edit. Their pinned resolved tarballs and integrity hashes were unchanged. Clean npm installation, frontend checks, and audit were rerun, and license metadata was regenerated from the corrected lockfile.
+
 ## Executed automated results
 
 | Check | Final observed result | Reproduction / scope |
