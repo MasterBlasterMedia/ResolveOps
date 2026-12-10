@@ -11,3 +11,7 @@ Password recovery uses a random token, a stored SHA-256 digest, an expiry, and a
 The read-only demo is a specific role, not a frontend flag. It cannot write tickets, mark shared notifications read, issue reset tokens, or access internal notes. It is suitable only for synthetic-data deployments. Each visitor has an independent session even though their view points to the same synthetic records.
 
 Study [SecurityConfiguration](../../backend/src/main/java/com/masterblastermedia/resolveops/security/SecurityConfiguration.java), [RateLimiter](../../backend/src/main/java/com/masterblastermedia/resolveops/security/RateLimiter.java), the [permissions matrix](../security/THREAT_MODEL.md), and the negative cases in [PlatformIT](../../backend/src/test/java/com/masterblastermedia/resolveops/PlatformIT.java).
+
+## Reviewed implementation checkpoint
+
+Compose enables forwarded-header processing only behind private Nginx. Nginx overwrites X-Forwarded-For and clears Forwarded, so arbitrary visitor headers cannot select rate-limit identities. A public TLS terminator needs an explicit trusted-proxy design. See [Trusted proxy boundary](../../infrastructure/nginx/default.conf) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

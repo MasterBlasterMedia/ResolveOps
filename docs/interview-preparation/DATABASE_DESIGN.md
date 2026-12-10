@@ -11,3 +11,7 @@ The application avoids N+1 behavior by using scalar identifiers on the ticket ag
 Optimistic concurrency is appropriate when conflicting edits are uncommon. Clients send a version; stale updates fail with 409. The scheduled worker uses pessimistic row locks because multiple workers must claim bounded work. These are different concurrency tools for different access patterns.
 
 Transactions make the ticket update, audit event, and notification one unit. PostgreSQL isolation does not automatically solve every race; version predicates and unique deduplication keys are still necessary. The database also checks that unresolved tickets have no resolution timestamp, preventing a seed-data error from becoming a permanent reporting inconsistency.
+
+## Reviewed implementation checkpoint
+
+The dashboard review distinguishes the current operational snapshot from a report’s creation-date cohort. SQL fixture comparisons protect old outstanding tickets from disappearing from operational cards. The performance report records small-dataset EXPLAIN results; a sequential scan is not automatically a defect. See [Reporting SQL](../../backend/src/main/java/com/masterblastermedia/resolveops/reporting/ReportingService.java) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

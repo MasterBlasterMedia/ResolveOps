@@ -1,5 +1,7 @@
 # ResolveOps engineering report
 
+**Historical initial implementation baseline.** The subsequent [final release review](FINAL_RELEASE_REVIEW.md) supersedes the counts, performance status, Linux-script verification, and release readiness below. This baseline is preserved as evidence of the original delivered work.
+
 Assessment date: **December 10, 2026**. Implementation and verification were AI-assisted in the owner's local Windows workspace. This report distinguishes executed local checks from configured future delivery steps.
 
 ## Release assessment

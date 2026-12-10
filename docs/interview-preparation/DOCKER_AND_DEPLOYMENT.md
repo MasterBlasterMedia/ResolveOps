@@ -11,3 +11,7 @@ Images are pinned by digest. Security package updates are explicitly versioned. 
 Health checks show whether a process and dependencies are available. They are not full business acceptance tests. Compose startup ordering waits for dependencies, while browser and integration tests verify workflows. The [operations guide](../deployment/OPERATIONS.md) explains production TLS requirements and backup/restore drills.
 
 GitHub Actions runs validation before release publishing. The `release` environment should require an owner review. No public repository, infrastructure, or registry publication has been performed as part of local construction. Explain that distinction when demonstrating the project.
+
+## Reviewed implementation checkpoint
+
+The release review executed uncached image layers, empty-volume seeding, restart/persistence, PostgreSQL outage recovery, and both backup script variants. Linux scripts ran in a Linux Docker CLI container on Docker Desktop, not on a separately provisioned Linux VPS. TLS hosting remains unverified. See [Executed deployment evidence](../qa/FINAL_RELEASE_REVIEW.md) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

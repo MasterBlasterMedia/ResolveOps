@@ -11,3 +11,7 @@ Vitest and Testing Library check forms, API-client behavior, table states, hooks
 JaCoCo enforces an 80% backend line-coverage floor. Coverage is a signal about unexecuted code, not proof of correctness. Inspect behavior and branch coverage, especially negative authorization cases. The frontend unit report does not instrument browser execution; do not add its percentage to E2E results or present it as whole-application coverage.
 
 Accessibility tests use axe tags for WCAG A/AA checks. They found real contrast and list-markup defects during development. Keyboard review, assistive-technology testing, and human judgment are still needed. See the engineering report for executed results, not just configured commands.
+
+## Reviewed implementation checkpoint
+
+Additional regressions cover literal wildcard search, dashboard scope, reopened response timestamps, completed-ticket escalation, CSV filters, simultaneous updates, expired Redis sessions, infrastructure errors, and existing asset dates. The expanded Chromium suite adds seven widths, interrupted reads, public documentation, keyboard entry, and an administrative dialog. See [Release browser checks](../../frontend/tests/e2e/release-review.spec.ts) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

@@ -1,0 +1,7 @@
+{
+  "outageStatus": 503,
+  "recoveryStatus": 200,
+  "expiredSessionStatus": 401,
+  "persistedTickets": 500,
+  "at": "2026-12-10T21:38:27.6507001+00:00"
+}

@@ -11,3 +11,7 @@ Constructor injection means Spring supplies dependencies when creating a bean. `
 The scheduler in [SlaMonitor](../../backend/src/main/java/com/masterblastermedia/resolveops/ticket/SlaMonitor.java) evaluates a bounded locked batch. The database supplies both row locks and unique keys, so the design does not rely solely on one JVM running at a time. [SlaPolicyStore](../../backend/src/main/java/com/masterblastermedia/resolveops/ticket/SlaPolicyStore.java) demonstrates caching and an after-commit application-event listener for invalidation.
 
 JPA handles entity identity and optimistic versions. JDBC is used deliberately for projections and aggregate queries where explicit SQL is easier to inspect. Both participate in the same Spring-managed datasource transaction. The incident-link test verifies that a failed related update does not leave a history entry.
+
+## Reviewed implementation checkpoint
+
+The outage drill exposed transaction-creation failures outside the original JDBC exception mapping. The advice now maps CannotCreateTransactionException to a sanitized 503, with MVC regression coverage and a real PostgreSQL stop/start drill. See [Exception boundary](../../backend/src/main/java/com/masterblastermedia/resolveops/shared/ApiExceptionHandler.java) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

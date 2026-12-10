@@ -34,4 +34,20 @@ For actual disaster recovery: stop application writes, provision a fresh Postgre
 
 ## Release policy
 
+The current [release review](../qa/FINAL_RELEASE_REVIEW.md) supersedes the initial baseline report for executed checks. Both backup script variants were executed: PowerShell on Windows and shell scripts inside a Linux Docker CLI container. This does not prove operation on every Linux host or a public TLS deployment.
+
+To reproduce the isolated drill after building local images:
+
+```sh
+docker compose -p resolveops-review-clean --env-file .env.example -f compose.yaml -f infrastructure/compose.review.yaml up --no-build -d --wait
+```
+
+This uses separate volumes and binds only `127.0.0.1:18080`. On PowerShell run `./scripts/recovery-check.ps1`; it stops only this named review project's PostgreSQL, verifies a sanitized 503 and recovery, then restarts Java/Redis and checks session expiry plus ticket persistence. The script never overwrites live business data. Remove only that disposable project when finished using the same `-p`, `--env-file`, and `-f` arguments with `down --volumes`.
+
+The default application disables forwarded-header interpretation; Compose explicitly enables it behind private Nginx. Nginx clears `Forwarded` and overwrites forwarded host/port/protocol/client-IP headers. An outer public TLS proxy needs separately allowlisted real-IP and HTTPS-scheme handling. Do not trust arbitrary incoming forwarded headers or directly expose the backend port.
+
+Public frontend builds can set `VITE_REPOSITORY_URL` as a Docker build argument after the repository is published. Until then, the introduction shows a pending-publication label instead of a dead link. Technical docs and third-party notices are generated from tracked files by `scripts/prepare-portfolio.mjs` during dev/build.
+
+The local no-cache image-layer build passed with the Maven download cache retained. It is not an air-gapped build or a second empty dependency-cache download. Pinned Alpine package availability still depends on upstream repositories.
+
 No remote repository, public demo, registry image, or paid service is created by local setup. The workflow publishes only after an explicitly created version tag passes all jobs and enters the `release` GitHub environment. Configure required reviewers and branch protection before use. Do not enable publishing until the owner approves repository publication, scans are clean, and environment-specific operational gates are met.

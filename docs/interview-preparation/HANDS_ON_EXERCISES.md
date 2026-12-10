@@ -25,3 +25,7 @@ These exercises are **not completed by the repository owner merely because this 
 | Not yet recorded | — | — | — | — |
 
 Keep the initial AI-assisted implementation separate from your own changes. In an interview, show a specific exercise commit and explain a bug you found, the alternatives you considered, and the test that protects the fix.
+
+## Reviewed implementation checkpoint
+
+The concurrent-update regression is now present in the AI-assisted reviewed baseline; reimplementing or explaining it does not retroactively establish personal authorship. Use the expanded fifteen-exercise sheet and keep solutions separate while practicing. See [Expanded exercise sheet](LIVE_CODING_EXERCISES.md) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

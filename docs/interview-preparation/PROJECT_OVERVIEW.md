@@ -15,3 +15,7 @@ Study in this order: React architecture → request flow and Spring → security
 The initial implementation and documentation are AI-assisted. The engineering report identifies tests that were actually run. Hands-on exercises are intentionally uncompleted until you perform and explain them. Say “I used AI assistance to build this project and personally implemented/tested these changes” only when you can name those changes and show your commits. Do not claim production ownership, independent authorship, or performance measurements that you have not established.
 
 The [60-question guide](INTERVIEW_QUESTIONS_AND_ANSWERS.md) provides starting answers, not a script. Replace the wording with your own understanding and use the [exercise log](HANDS_ON_EXERCISES.md) to build evidence.
+
+## Reviewed implementation checkpoint
+
+Follow the timed walkthrough for the complete form → security → controller → transaction → cache path. The owner’s personal exercise log remains blank until independently completed. See [Timed walkthrough](PROJECT_WALKTHROUGH.md) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

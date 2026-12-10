@@ -1,0 +1,407 @@
+{
+  "at": "2026-12-10T21:23:07.909Z",
+  "environment": {
+    "platform": "win32",
+    "cpu": "AMD Ryzen 7 7700X 8-Core Processor             ",
+    "logicalProcessors": 16,
+    "memoryGiB": 127.61505508422852,
+    "node": "v24.15.0"
+  },
+  "dataset": {
+    "tickets": 500,
+    "assets": 200,
+    "users": 101,
+    "incidents": 50,
+    "articles": 30
+  },
+  "results": [
+    {
+      "users": 1,
+      "path": "/dashboard",
+      "requests": 5,
+      "medianMs": 11.883499999999913,
+      "p95Ms": 12.33179999999993,
+      "errorRate": 0,
+      "statuses": {
+        "200": 5
+      }
+    },
+    {
+      "users": 1,
+      "path": "/tickets?page=0&size=20",
+      "requests": 5,
+      "medianMs": 10.402299999997922,
+      "p95Ms": 11.005599999998594,
+      "errorRate": 0,
+      "statuses": {
+        "200": 5
+      }
+    },
+    {
+      "users": 1,
+      "path": "/reports?from=2026-01-01&to=2026-12-31",
+      "requests": 5,
+      "medianMs": 12.881499999999505,
+      "p95Ms": 14.396099999999933,
+      "errorRate": 0,
+      "statuses": {
+        "200": 5
+      }
+    },
+    {
+      "users": 1,
+      "path": "/tickets?search=VPN&sort=deadline",
+      "requests": 5,
+      "medianMs": 11.289899999999761,
+      "p95Ms": 16.25919999999951,
+      "errorRate": 0,
+      "statuses": {
+        "200": 5
+      }
+    },
+    {
+      "users": 5,
+      "path": "/dashboard",
+      "requests": 25,
+      "medianMs": 10.225099999996019,
+      "p95Ms": 11.34979999999996,
+      "errorRate": 0,
+      "statuses": {
+        "200": 25
+      }
+    },
+    {
+      "users": 5,
+      "path": "/tickets?page=0&size=20",
+      "requests": 25,
+      "medianMs": 9.870599999994738,
+      "p95Ms": 10.510800000000017,
+      "errorRate": 0,
+      "statuses": {
+        "200": 25
+      }
+    },
+    {
+      "users": 5,
+      "path": "/reports?from=2026-01-01&to=2026-12-31",
+      "requests": 25,
+      "medianMs": 11.274199999999837,
+      "p95Ms": 12.443200000001525,
+      "errorRate": 0,
+      "statuses": {
+        "200": 25
+      }
+    },
+    {
+      "users": 5,
+      "path": "/tickets?search=VPN&sort=deadline",
+      "requests": 25,
+      "medianMs": 9.870899999998073,
+      "p95Ms": 10.814800000000105,
+      "errorRate": 0,
+      "statuses": {
+        "200": 25
+      }
+    },
+    {
+      "users": 10,
+      "path": "/dashboard",
+      "requests": 50,
+      "medianMs": 11.069999999999709,
+      "p95Ms": 12.002300000000105,
+      "errorRate": 0,
+      "statuses": {
+        "200": 50
+      }
+    },
+    {
+      "users": 10,
+      "path": "/tickets?page=0&size=20",
+      "requests": 50,
+      "medianMs": 11.407899999998335,
+      "p95Ms": 12.645299999996496,
+      "errorRate": 0,
+      "statuses": {
+        "200": 50
+      }
+    },
+    {
+      "users": 10,
+      "path": "/reports?from=2026-01-01&to=2026-12-31",
+      "requests": 50,
+      "medianMs": 12.323499999998603,
+      "p95Ms": 13.988300000004529,
+      "errorRate": 0,
+      "statuses": {
+        "200": 50
+      }
+    },
+    {
+      "users": 10,
+      "path": "/tickets?search=VPN&sort=deadline",
+      "requests": 50,
+      "medianMs": 10.200900000003458,
+      "p95Ms": 17.768500000005588,
+      "errorRate": 0,
+      "statuses": {
+        "200": 50
+      }
+    }
+  ],
+  "resources": [
+    {
+      "name": "resolveops-review-clean-backend-1",
+      "samples": 12,
+      "memoryPeakMiB": 707.4,
+      "cpuMeanPercent": 4.306666666666667,
+      "cpuMaxPercent": 9.13
+    },
+    {
+      "name": "resolveops-review-clean-frontend-1",
+      "samples": 12,
+      "memoryPeakMiB": 15.83,
+      "cpuMeanPercent": 0.16,
+      "cpuMaxPercent": 0.32
+    },
+    {
+      "name": "resolveops-review-clean-postgres-1",
+      "samples": 12,
+      "memoryPeakMiB": 86.54,
+      "cpuMeanPercent": 1.4283333333333335,
+      "cpuMaxPercent": 5.56
+    },
+    {
+      "name": "resolveops-review-clean-redis-1",
+      "samples": 12,
+      "memoryPeakMiB": 8.051,
+      "cpuMeanPercent": 1.1224999999999998,
+      "cpuMaxPercent": 2.21
+    }
+  ],
+  "browser": {
+    "at": "2026-12-10T21:30:33.160Z",
+    "browser": "159.0.8154.6",
+    "viewport": "1440x900",
+    "network": "localhost, unthrottled",
+    "samples": [
+      {
+        "route": "/",
+        "readyMs": 896.8148000000001,
+        "domContentLoadedMs": 57.79999999701977,
+        "loadMs": 58.099999994039536,
+        "lcpMs": 440,
+        "transferBytes": 873604
+      },
+      {
+        "route": "/",
+        "readyMs": 126.8095000000003,
+        "domContentLoadedMs": 49.599999994039536,
+        "loadMs": 49.599999994039536,
+        "lcpMs": 124,
+        "transferBytes": 873604
+      },
+      {
+        "route": "/",
+        "readyMs": 124.3434000000002,
+        "domContentLoadedMs": 50.900000005960464,
+        "loadMs": 50.900000005960464,
+        "lcpMs": 124,
+        "transferBytes": 873604
+      },
+      {
+        "route": "/",
+        "readyMs": 121.70679999999993,
+        "domContentLoadedMs": 51,
+        "loadMs": 51,
+        "lcpMs": 120,
+        "transferBytes": 873604
+      },
+      {
+        "route": "/",
+        "readyMs": 119.28949999999986,
+        "domContentLoadedMs": 47.20000000298023,
+        "loadMs": 47.20000000298023,
+        "lcpMs": 120,
+        "transferBytes": 873604
+      },
+      {
+        "route": "/",
+        "readyMs": 411.3665000000001,
+        "domContentLoadedMs": 47.3999999910593,
+        "loadMs": 47.3999999910593,
+        "lcpMs": 412,
+        "transferBytes": 1174716
+      },
+      {
+        "route": "/",
+        "readyMs": 409.09679999999935,
+        "domContentLoadedMs": 48.79999999701977,
+        "loadMs": 49.099999994039536,
+        "lcpMs": 408,
+        "transferBytes": 1174716
+      },
+      {
+        "route": "/",
+        "readyMs": 899.7042000000001,
+        "domContentLoadedMs": 46.70000000298023,
+        "loadMs": 46.900000005960464,
+        "lcpMs": 416,
+        "transferBytes": 1174716
+      },
+      {
+        "route": "/",
+        "readyMs": 914.1813999999995,
+        "domContentLoadedMs": 53.20000000298023,
+        "loadMs": 53.400000005960464,
+        "lcpMs": 412,
+        "transferBytes": 1174716
+      },
+      {
+        "route": "/",
+        "readyMs": 412.5630000000001,
+        "domContentLoadedMs": 50.20000000298023,
+        "loadMs": 50.20000000298023,
+        "lcpMs": 412,
+        "transferBytes": 1174716
+      },
+      {
+        "route": "/tickets",
+        "readyMs": 419.7392,
+        "domContentLoadedMs": 50.70000000298023,
+        "loadMs": 50.900000005960464,
+        "lcpMs": 420,
+        "transferBytes": 801355
+      },
+      {
+        "route": "/tickets",
+        "readyMs": 417.33020000000033,
+        "domContentLoadedMs": 46.900000005960464,
+        "loadMs": 46.900000005960464,
+        "lcpMs": 420,
+        "transferBytes": 801355
+      },
+      {
+        "route": "/tickets",
+        "readyMs": 417.2553999999982,
+        "domContentLoadedMs": 49.099999994039536,
+        "loadMs": 49.099999994039536,
+        "lcpMs": 420,
+        "transferBytes": 801355
+      },
+      {
+        "route": "/tickets",
+        "readyMs": 416.6332000000002,
+        "domContentLoadedMs": 49.29999999701977,
+        "loadMs": 49.29999999701977,
+        "lcpMs": 416,
+        "transferBytes": 801355
+      },
+      {
+        "route": "/tickets",
+        "readyMs": 416.45780000000013,
+        "domContentLoadedMs": 49,
+        "loadMs": 49.099999994039536,
+        "lcpMs": 416,
+        "transferBytes": 801355
+      }
+    ],
+    "groups": [
+      {
+        "name": "Anonymous introduction",
+        "samples": 5,
+        "readyMedianMs": 124.3434000000002,
+        "readyP95Ms": 896.8148000000001,
+        "lcpMedianMs": 124,
+        "loadMedianMs": 50.900000005960464
+      },
+      {
+        "name": "Dashboard (existing demo session)",
+        "samples": 5,
+        "readyMedianMs": 412.5630000000001,
+        "readyP95Ms": 914.1813999999995,
+        "lcpMedianMs": 412,
+        "loadMedianMs": 49.099999994039536
+      },
+      {
+        "name": "Ticket list (existing demo session)",
+        "samples": 5,
+        "readyMedianMs": 417.2553999999982,
+        "readyP95Ms": 419.7392,
+        "lcpMedianMs": 420,
+        "loadMedianMs": 49.099999994039536
+      }
+    ]
+  },
+  "bundles": [
+    {
+      "file": "AboutPage-KK-fzYVQ.js",
+      "bytes": 3204,
+      "gzipBytes": 1546
+    },
+    {
+      "file": "Add-C1vuZhby.js",
+      "bytes": 42188,
+      "gzipBytes": 14738
+    },
+    {
+      "file": "DashboardPage-CrEwdlsz.js",
+      "bytes": 454016,
+      "gzipBytes": 127316
+    },
+    {
+      "file": "DataTable-Bfpnhuka.js",
+      "bytes": 4739,
+      "gzipBytes": 1659
+    },
+    {
+      "file": "DownloadOutlined-CuyWN9Uj.js",
+      "bytes": 191,
+      "gzipBytes": 187
+    },
+    {
+      "file": "index-bZBoWDrm.css",
+      "bytes": 2400,
+      "gzipBytes": 943
+    },
+    {
+      "file": "index-CGMQ3eYC.js",
+      "bytes": 712649,
+      "gzipBytes": 221036
+    },
+    {
+      "file": "KnowledgePage-CcVWC-QH.js",
+      "bytes": 14665,
+      "gzipBytes": 4995
+    },
+    {
+      "file": "ResourceForm-B5ra1sYD.js",
+      "bytes": 3469,
+      "gzipBytes": 1612
+    },
+    {
+      "file": "ResourcePage-DigYr2wr.js",
+      "bytes": 12063,
+      "gzipBytes": 4271
+    },
+    {
+      "file": "StatusChip-B0z4I0jA.js",
+      "bytes": 7355,
+      "gzipBytes": 2623
+    },
+    {
+      "file": "TicketDetailPage-CFOvUFbm.js",
+      "bytes": 6484,
+      "gzipBytes": 2218
+    },
+    {
+      "file": "TicketForm-DAMFCK1u.js",
+      "bytes": 10968,
+      "gzipBytes": 4179
+    },
+    {
+      "file": "TicketListPage-CQEVzilD.js",
+      "bytes": 4213,
+      "gzipBytes": 1755
+    }
+  ]
+}

@@ -38,6 +38,7 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint
+      - run: node ../scripts/verify-docs.mjs
       - run: npm run test:coverage
       - run: npm run build
       - run: npm audit --audit-level=high
@@ -73,10 +74,14 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-      - name: Scan tracked source for secrets
+        with: {fetch-depth: 0}
+      - name: Scan every reachable source revision for secrets
         run: |
           mkdir /tmp/resolveops-source
-          git archive HEAD | tar -x -C /tmp/resolveops-source
+          for revision in $(git rev-list --all); do
+            mkdir "/tmp/resolveops-source/$revision"
+            git archive "$revision" | tar -x -C "/tmp/resolveops-source/$revision"
+          done
           docker run --rm -v /tmp/resolveops-source:/workspace:ro aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --scanners secret --offline-scan --exit-code 1 /workspace
   publish:
     if: startsWith(github.ref, 'refs/tags/v')
@@ -92,6 +97,6 @@ jobs:
         env: {RELEASE_TAG: '${{ github.ref_name }}'}
         run: |
           docker build -t "ghcr.io/masterblastermedia/resolveops-backend:$RELEASE_TAG" backend
-          docker build -f frontend/Dockerfile -t "ghcr.io/masterblastermedia/resolveops-frontend:$RELEASE_TAG" .
+          docker build --build-arg VITE_REPOSITORY_URL=https://github.com/MasterBlasterMedia/ResolveOps -f frontend/Dockerfile -t "ghcr.io/masterblastermedia/resolveops-frontend:$RELEASE_TAG" .
           docker push "ghcr.io/masterblastermedia/resolveops-backend:$RELEASE_TAG"
           docker push "ghcr.io/masterblastermedia/resolveops-frontend:$RELEASE_TAG"

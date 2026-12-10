@@ -49,7 +49,9 @@ test("recruiter demo navigation, data, read-only protection and accessibility", 
   await expect(
     page.getByRole("button", { name: "New ticket", exact: true }),
   ).toHaveCount(0);
-  await page.getByLabel("Search tickets", { exact: true }).fill("VPN");
+  await page
+    .getByLabel("Search tickets", { exact: true })
+    .fill("Unable to connect to the corporate VPN");
   await expect(
     page
       .getByRole("cell", {

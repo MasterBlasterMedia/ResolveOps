@@ -1,10 +1,14 @@
-# ResolveOps
+# ResolveOps — Enterprise IT Service Management Platform
+
+**React | TypeScript | Java | Spring Boot | PostgreSQL | Redis | Docker**
+
+![ResolveOps wordmark](docs/brand/wordmark.svg)
 
 **A working enterprise service desk, with the engineering behind it open for inspection.**
 
 ResolveOps connects support tickets, incident response, IT assets, service-level commitments, and internal knowledge in one responsive workspace. It is an AI-assisted full-stack portfolio project for **MasterBlasterMedia**, built to be run, tested, and studied.
 
-**[Explore Live Demo →](http://localhost:8080)** · [Architecture](docs/architecture/DECISIONS.md) · [Engineering report](docs/qa/ENGINEERING_REPORT.md) · [Interview study guide](docs/interview-preparation/PROJECT_OVERVIEW.md)
+**[Explore Local Demo →](http://localhost:8080)** · [Architecture](docs/architecture/DECISIONS.md) · [Release review](docs/qa/FINAL_RELEASE_REVIEW.md) · [Seven-minute walkthrough](docs/interview-preparation/PROJECT_WALKTHROUGH.md)
 
 The demo link points to your locally running application. Select **Explore Live Demo** on its welcome screen; no account is required. Public hosting and repository publication have not been performed. The intended repository is `MasterBlasterMedia/ResolveOps`.
 
@@ -13,6 +17,23 @@ The demo link points to your locally running application. Select **Explore Live 
 ## Why this exists
 
 Service teams lose time when requests, incident decisions, asset ownership, and previous fixes live in disconnected tools. ResolveOps gives employees a place to request help and gives technicians a traceable workflow for resolving it. Managers can inspect workload and service commitments using metrics computed from the database.
+
+## Verified release candidate
+
+Target: **v1.0.0**, local candidate **v1.0.0-rc.1**. Publication requires owner approval; remote CI, public hosting, and registry publication are not claimed complete.
+
+| Executed local check | Result |
+|---|---|
+| Backend | 100 passing tests: 67 unit/MVC + 33 real HTTP integration tests |
+| Backend coverage | 93.51% lines, 1,152 / 1,232; enforced minimum 80% |
+| Frontend | 25 passing tests; strict types and lint pass |
+| Frontend unit coverage | 58.60% lines, 126 / 215 instrumented/imported lines; not whole-app coverage |
+| Browser | 14 passing scenarios: 8 Chromium, 3 Firefox, 3 WebKit |
+| Accessibility | Zero axe violations in checked views; seven responsive widths; manual screen-reader audit outstanding |
+| Security scans | Zero detected HIGH/CRITICAL findings across four runtime images; npm audit zero vulnerabilities |
+| Recovery | Empty-volume initialization, database outage/recovery, restart persistence, Windows and Linux-script restore verified |
+
+The [final review](docs/qa/FINAL_RELEASE_REVIEW.md), [performance assessment](docs/qa/PERFORMANCE_ASSESSMENT.md), and [security assessment](docs/security/RELEASE_ASSESSMENT.md) explain scope and remaining risks. These are local results, not remote CI badges or claims of exhaustive correctness.
 
 ## Run it
 
@@ -52,7 +73,7 @@ Stopping containers preserves the database volume. [Deployment and recovery guid
 | Tickets | Create, edit, prioritize, assign, filter, paginate, comment, add private notes, escalate, resolve, close, reopen within 14 days, inspect history, export CSV |
 | Incidents | Own and classify incidents, move through response stages, link tickets, escalate, record resolution, root cause, and review |
 | Assets | Track seven asset types, employee/department ownership, warranty dates, maintenance notes, reassignment, retirement, history, CSV |
-| Knowledge | Search, draft, edit, publish, preserve versions, attribute authors, link tickets; content renders as safe plain text |
+| Knowledge | Search, draft, edit, publish, read preserved versions, attribute authors; ticket linking is available through the API; content renders as safe plain text |
 | SLAs | Priority policies, response/resolution targets, work schedules, IANA time zones, holidays, countdowns, scheduled idempotent escalation |
 | People | Manage employees, roles, activation, departments, managers, and support-team names without deleting historical records |
 | Analytics | SQL-backed dashboard, UTC date-range reports, department/priority/workload breakdowns, incident and asset summaries |
@@ -151,6 +172,8 @@ Start with the [project walkthrough](docs/interview-preparation/PROJECT_OVERVIEW
 
 Known scope limits: one organization per deployment, bounded CSV exports (100 tickets/assets), simple weekday business schedules, polling rather than push notifications, text-only articles, support teams represented as department attributes, no email provider, no attachments, and no enterprise SSO. See the report for detailed release gates.
 
-Future work: OIDC/SSO, attachment scanning, normalized support-team membership, asynchronous large exports, rich-text sanitization with a strict allowlist, performance load tests, database least-privilege migration/runtime identities, and production observability. Add these only with tests and an explicit operational need.
+Future work: OIDC/SSO, attachment scanning, normalized support-team membership, asynchronous large exports, rich-text sanitization with a strict allowlist, sustained production-like load tests, database least-privilege migration/runtime identities, and production observability. The [roadmap](docs/development/ROADMAP.md) separates proposals from completed behavior.
 
-MIT licensed. See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CHANGELOG.md](CHANGELOG.md).
+Original source is MIT licensed; dependencies retain their own terms. See [license inventories and distribution considerations](docs/deployment/LICENSING.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CHANGELOG.md](CHANGELOG.md).
+
+Practice with [15 live coding exercises](docs/interview-preparation/LIVE_CODING_EXERCISES.md) and separate solution notes. Public deployment choices and current cost assumptions are in the [hosting comparison](docs/deployment/HOSTING_COMPARISON.md). No infrastructure purchase or private-network exposure is part of this local candidate.

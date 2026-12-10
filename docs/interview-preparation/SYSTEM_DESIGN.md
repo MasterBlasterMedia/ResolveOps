@@ -10,4 +10,8 @@ Multi-tenancy would require tenant identity on every business record, query scop
 
 High availability requires managed database failover/backups, Redis availability or accepted session loss, multiple application instances, load balancing, health-based routing, and operational alerts. Define recovery point and recovery time objectives before choosing infrastructure. Those production services are not provisioned by the portfolio.
 
-For observability, correlation IDs link requests to failures, Actuator exposes restricted health, and business audit events explain changes. Production would add structured centralized logs, traces, metrics, dashboards, and alert ownership. Audit logs and performance logs solve different problems and have different retention/security requirements.
+For observability, generated correlation IDs appear in headers and known error bodies, Actuator exposes restricted health, and business audit events explain changes. IDs are not yet integrated with structured logging. Production would add structured centralized logs, traces, metrics, dashboards, and alert ownership. Audit logs and performance logs solve different problems and have different retention/security requirements.
+
+## Reviewed implementation checkpoint
+
+The current correlation filter returns a generated identifier in response headers and known problem bodies. It does not install an MDC logging context or distributed tracing; production request-to-log correlation remains work to implement. High availability and tenant isolation are proposed design work, not delivered capabilities. See [Actual observability boundary](../../backend/src/main/java/com/masterblastermedia/resolveops/security/RequestSecurityFilter.java) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

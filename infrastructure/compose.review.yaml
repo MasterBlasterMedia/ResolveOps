@@ -1,0 +1,11 @@
+# Disposable local verification only; invoke after compose.yaml with -p resolveops-review-clean.
+services:
+  postgres:
+    image: resolveops-postgres:latest
+  redis:
+    image: resolveops-redis:latest
+  backend:
+    image: resolveops-backend:latest
+  frontend:
+    image: resolveops-frontend:latest
+    ports: !override ["127.0.0.1:18080:8080"]

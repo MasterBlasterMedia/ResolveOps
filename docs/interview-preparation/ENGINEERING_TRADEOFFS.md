@@ -18,3 +18,7 @@
 A strong interview answer explains the requirement, the alternatives considered, the selected trade-off, and the evidence that it works. Do not describe every choice as universally best. For example, JWTs can be useful for independent API clients; they simply do not solve this same-origin application’s needs better than server sessions.
 
 Read [DECISIONS.md](../architecture/DECISIONS.md) and [the engineering report](../qa/ENGINEERING_REPORT.md) alongside this guide. The report is the authority for what was actually verified.
+
+## Reviewed implementation checkpoint
+
+The review retains the monolith and mixed persistence model. Small department/SLA controllers still contain SQL rather than dedicated services; extracting them is reasonable when behavior grows, but adding pass-through abstractions now would not solve a measured defect. Their last-write-wins updates remain a documented trade-off. See [Small administrative boundary](../../backend/src/main/java/com/masterblastermedia/resolveops/department/DepartmentController.java) and the [current release review](../qa/FINAL_RELEASE_REVIEW.md).

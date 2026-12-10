@@ -1,0 +1,2692 @@
+[
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "acl-libs",
+    "version": "2.3.2-r1",
+    "licenses": [
+      "LGPL-2.1-or-later",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "alpine-baselayout",
+    "version": "3.7.2-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "alpine-baselayout-data",
+    "version": "3.7.2-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "alpine-keys",
+    "version": "2.6-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "alpine-release",
+    "version": "3.24.4-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "apk-tools",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "brotli-libs",
+    "version": "1.2.1-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "busybox",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "busybox-binsh",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ca-certificates",
+    "version": "20261020-r0",
+    "licenses": [
+      "MPL-2.0",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ca-certificates-bundle",
+    "version": "20261020-r0",
+    "licenses": [
+      "MPL-2.0",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "coreutils",
+    "version": "9.11-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "coreutils-env",
+    "version": "9.11-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "coreutils-fmt",
+    "version": "9.11-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "coreutils-sha512sum",
+    "version": "9.11-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "encodings",
+    "version": "1.1.0-r0",
+    "licenses": [
+      "Public",
+      "Domain"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "font-dejavu",
+    "version": "2.37-r6",
+    "licenses": [
+      "Bitstream-Vera"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "fontconfig",
+    "version": "2.17.1-r1",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "freetype",
+    "version": "2.14.3-r0",
+    "licenses": [
+      "FTL",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gdbm",
+    "version": "1.26-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gmp",
+    "version": "6.3.0-r4",
+    "licenses": [
+      "LGPL-3.0-or-later",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg-dirmngr",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg-gpgconf",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg-keyboxd",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg-utils",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnupg-wks-client",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gnutls",
+    "version": "3.8.14-r0",
+    "licenses": [
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gpg",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gpg-agent",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gpg-wks-server",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gpgsm",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "gpgv",
+    "version": "2.4.9-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libapk",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libassuan",
+    "version": "3.0.2-r0",
+    "licenses": [
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libattr",
+    "version": "2.5.2-r2",
+    "licenses": [
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libbz2",
+    "version": "1.0.8-r6",
+    "licenses": [
+      "bzip-2-1.0.6"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libcrypto3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libexpat",
+    "version": "2.10.0-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libffi",
+    "version": "3.5.2-r1",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libfontenc",
+    "version": "1.1.10-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libgcrypt",
+    "version": "1.12.2-r0",
+    "licenses": [
+      "LGPL-2.1-or-later",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libgpg-error",
+    "version": "1.61-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libidn2",
+    "version": "2.3.8-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libintl",
+    "version": "1.0-r0",
+    "licenses": [
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libksba",
+    "version": "1.7.0-r0",
+    "licenses": [
+      "LGPL-3.0-only",
+      "GPL-2.0-only",
+      "GPL-3.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libldap",
+    "version": "2.6.15-r0",
+    "licenses": [
+      "OLDAP-2.8"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libncursesw",
+    "version": "6.6_p20260516-r0",
+    "licenses": [
+      "X-11"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libpng",
+    "version": "1.6.59-r0",
+    "licenses": [
+      "Libpng"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libsasl",
+    "version": "2.1.28-r9",
+    "licenses": [
+      "BSD-3-Clause-Attribution",
+      "BSD-4-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libssl3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libtasn1",
+    "version": "4.21.0-r0",
+    "licenses": [
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "libunistring",
+    "version": "1.4.2-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "mkfontscale",
+    "version": "1.2.4-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "musl",
+    "version": "1.2.6-r3",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "musl-locales",
+    "version": "0.1.0-r1",
+    "licenses": [
+      "LGPL-3.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "musl-locales-lang",
+    "version": "0.1.0-r1",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "musl-utils",
+    "version": "1.2.6-r3",
+    "licenses": [
+      "MIT",
+      "BSD-2-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ncurses-terminfo-base",
+    "version": "6.6_p20260516-r0",
+    "licenses": [
+      "X-11"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "nettle",
+    "version": "3.10.2-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "npth",
+    "version": "1.8-r0",
+    "licenses": [
+      "LGPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "openssl",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "p11-kit",
+    "version": "0.26.2-r0",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "p11-kit-trust",
+    "version": "0.26.2-r0",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "pinentry",
+    "version": "1.3.2-r0",
+    "licenses": [
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "scanelf",
+    "version": "1.3.9-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "skalibs-libs",
+    "version": "2.15.0.0-r0",
+    "licenses": [
+      "ISC"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "sqlite-libs",
+    "version": "3.54.1-r0",
+    "licenses": [
+      "blessing"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ssl_client",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "tzdata",
+    "version": "2026f-r0",
+    "licenses": [
+      "Public-Domain"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "utmps-libs",
+    "version": "0.1.3.3-r0",
+    "licenses": [
+      "ISC"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "zlib",
+    "version": "1.3.2-r1",
+    "licenses": [
+      "Zlib"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "zstd-libs",
+    "version": "1.5.7-r2",
+    "licenses": [
+      "BSD-3-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ch.qos.logback:logback-classic",
+    "version": "1.6.6",
+    "licenses": [
+      "EPL-2.0",
+      "LGPL-2.1-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "ch.qos.logback:logback-core",
+    "version": "1.6.6",
+    "licenses": [
+      "EPL-2.0",
+      "LGPL-2.1-only"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "com.fasterxml.jackson.core:jackson-annotations",
+    "version": "2.21",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "com.fasterxml:classmate",
+    "version": "1.8.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "com.masterblastermedia:resolveops",
+    "version": "1.0.0-RC1",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "com.sun.istack:istack-commons-runtime",
+    "version": "4.1.2",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "com.zaxxer:HikariCP",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "commons-logging:commons-logging",
+    "version": "1.4.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.lettuce:lettuce-core",
+    "version": "7.8.0.RELEASE",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.micrometer:micrometer-commons",
+    "version": "1.18.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.micrometer:micrometer-core",
+    "version": "1.18.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.micrometer:micrometer-jakarta9",
+    "version": "1.18.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.micrometer:micrometer-observation",
+    "version": "1.18.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-buffer",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-codec-base",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-codec-dns",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-common",
+    "version": "4.2.20.Final",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-handler",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-resolver",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-resolver-dns",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-transport",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.netty:netty-transport-native-unix-common",
+    "version": "4.2.20.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.projectreactor:reactor-core",
+    "version": "3.9.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.swagger.core.v3:swagger-annotations",
+    "version": "3.0.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.swagger.core.v3:swagger-core",
+    "version": "3.0.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "io.swagger.core.v3:swagger-models",
+    "version": "3.0.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.activation:jakarta.activation-api",
+    "version": "2.1.4",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.annotation:jakarta.annotation-api",
+    "version": "3.0.0",
+    "licenses": [
+      "EPL-2.0",
+      "GPL-2.0-with-classpath-exception"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.inject:jakarta.inject-api",
+    "version": "2.0.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.persistence:jakarta.persistence-api",
+    "version": "3.2.0",
+    "licenses": [
+      "EPL-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.transaction:jakarta.transaction-api",
+    "version": "2.0.1",
+    "licenses": [
+      "EPL-2.0",
+      "GPL-2.0-with-classpath-exception"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.validation:jakarta.validation-api",
+    "version": "3.1.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+    "version": "4.0.5",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "net.bytebuddy:byte-buddy",
+    "version": "1.18.17",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.antlr:antlr4-runtime",
+    "version": "4.13.2",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.commons:commons-lang3",
+    "version": "3.21.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.logging.log4j:log4j-api",
+    "version": "2.26.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.logging.log4j:log4j-to-slf4j",
+    "version": "2.26.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.tomcat.embed:tomcat-embed-core",
+    "version": "11.0.27",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.tomcat.embed:tomcat-embed-el",
+    "version": "11.0.27",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
+    "version": "11.0.27",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.aspectj:aspectjweaver",
+    "version": "1.9.27",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.checkerframework:checker-qual",
+    "version": "3.55.1",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.eclipse.angus:angus-activation",
+    "version": "2.0.3",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.flywaydb:flyway-core",
+    "version": "12.11.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.flywaydb:flyway-database-postgresql",
+    "version": "12.11.0",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.glassfish.jaxb:jaxb-core",
+    "version": "4.0.9",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.glassfish.jaxb:jaxb-runtime",
+    "version": "4.0.9",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.glassfish.jaxb:txw2",
+    "version": "4.0.9",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.hdrhistogram:HdrHistogram",
+    "version": "2.2.2",
+    "licenses": [
+      "CC0-1.0",
+      "BSD-2-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.hibernate.models:hibernate-models",
+    "version": "1.1.2",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.hibernate.validator:hibernate-validator",
+    "version": "9.1.6.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.hibernate:hibernate-core",
+    "version": "7.4.15.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.jboss.logging:jboss-logging",
+    "version": "3.6.3.Final",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.jctools:jctools-core",
+    "version": "4.0.7",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.jctools:jctools-core-jdk11",
+    "version": "4.0.7",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.jspecify:jspecify",
+    "version": "1.0.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.postgresql:postgresql",
+    "version": "42.7.14",
+    "licenses": [
+      "BSD-2-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.reactivestreams:reactive-streams",
+    "version": "1.0.4",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.slf4j:jul-to-slf4j",
+    "version": "2.0.20",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.slf4j:slf4j-api",
+    "version": "2.0.20",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.snakeyaml:snakeyaml-engine",
+    "version": "3.0.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springdoc:springdoc-openapi-starter-common",
+    "version": "3.2.1",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springdoc:springdoc-openapi-starter-webmvc-api",
+    "version": "3.2.1",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springdoc:springdoc-openapi-starter-webmvc-ui",
+    "version": "3.2.1",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-actuator",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-autoconfigure",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-cache",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-data-commons",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-data-jpa",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-data-redis",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-flyway",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-health",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-hibernate",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-http-converter",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-jackson",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-jarmode-tools",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-jdbc",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-jpa",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-micrometer-metrics",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-micrometer-observation",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-netty",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-persistence",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-security",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-servlet",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-session",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-session-data-redis",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-sql",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-tomcat",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-transaction",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-validation",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-web-server",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.boot:spring-boot-webmvc",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.data:spring-data-commons",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.data:spring-data-jpa",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.data:spring-data-keyvalue",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.data:spring-data-redis",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.security:spring-security-config",
+    "version": "7.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.security:spring-security-core",
+    "version": "7.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.security:spring-security-crypto",
+    "version": "7.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.security:spring-security-web",
+    "version": "7.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.session:spring-session-core",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework.session:spring-session-data-redis",
+    "version": "4.2.0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-aop",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-aspects",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-beans",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-context",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-context-support",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-core",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-expression",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-jdbc",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-messaging",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-orm",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-oxm",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-tx",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-web",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.springframework:spring-webmvc",
+    "version": "7.1.0",
+    "licenses": [
+      "Apache-2.0",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.webjars:swagger-ui",
+    "version": "5.35.1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.webjars:webjars-locator-lite",
+    "version": "1.1.5",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "org.yaml:snakeyaml",
+    "version": "2.7",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "redis.clients.authentication:redis-authx-core",
+    "version": "0.1.1-beta2",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "tools.jackson.core:jackson-core",
+    "version": "3.1.8",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "tools.jackson.core:jackson-databind",
+    "version": "3.1.8",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-backend",
+    "digest": "sha256:fe136c20a682f26e4e592a0fd796a3462a3eba38c159635b4137c536bf4fae82",
+    "name": "tools.jackson.dataformat:jackson-dataformat-yaml",
+    "version": "3.1.8",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "alpine-baselayout",
+    "version": "3.7.2-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "alpine-baselayout-data",
+    "version": "3.7.2-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "alpine-keys",
+    "version": "2.6-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "alpine-release",
+    "version": "3.24.4-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "apk-tools",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "busybox",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "busybox-binsh",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "ca-certificates-bundle",
+    "version": "20261020-r0",
+    "licenses": [
+      "MPL-2.0",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "libapk",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "libcrypto3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "libssl3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "musl",
+    "version": "1.2.6-r3",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "musl-utils",
+    "version": "1.2.6-r3",
+    "licenses": [
+      "MIT",
+      "BSD-2-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "nginx",
+    "version": "1.30.8-r2",
+    "licenses": [
+      "BSD-2-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "pcre2",
+    "version": "10.49-r0",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "scanelf",
+    "version": "1.3.9-r1",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "ssl_client",
+    "version": "1.37.0-r32",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-frontend",
+    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "name": "zlib",
+    "version": "1.4-r0",
+    "licenses": [
+      "Zlib"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": ".postgresql-rundeps",
+    "version": "20261208.012152",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "alpine-baselayout",
+    "version": "3.8.0-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "alpine-baselayout-data",
+    "version": "3.8.0-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "alpine-keys",
+    "version": "2.6-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "alpine-release",
+    "version": "3.25.0-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "apk-tools",
+    "version": "3.0.11-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "bash",
+    "version": "5.3.9-r2",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "brotli-libs",
+    "version": "1.2.1-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "busybox",
+    "version": "1.38.0-r9",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "busybox-binsh",
+    "version": "1.38.0-r9",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "c-ares",
+    "version": "1.34.9-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "ca-certificates-bundle",
+    "version": "20261020-r0",
+    "licenses": [
+      "MPL-2.0",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "gdbm",
+    "version": "1.26-r0",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "icu-data-full",
+    "version": "78.3-r0",
+    "licenses": [
+      "ICU"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "icu-libs",
+    "version": "78.3-r0",
+    "licenses": [
+      "ICU"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "keyutils-libs",
+    "version": "1.6.3-r4",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "krb5-conf",
+    "version": "1.0-r2",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "krb5-libs",
+    "version": "1.22.3-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libapk",
+    "version": "3.0.11-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libcom_err",
+    "version": "1.47.4-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.0-or-later",
+      "BSD-3-Clause",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libcrypto3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libcurl",
+    "version": "8.23.0-r0",
+    "licenses": [
+      "curl"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libedit",
+    "version": "20260512.3.1-r0",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libffi",
+    "version": "3.8.2-r1",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libgcc",
+    "version": "15.2.0-r9",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libidn2",
+    "version": "2.3.8-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libldap",
+    "version": "2.6.15-r0",
+    "licenses": [
+      "OLDAP-2.8"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libncursesw",
+    "version": "6.6_p20261114-r0",
+    "licenses": [
+      "X-11"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libpsl",
+    "version": "0.21.5-r3",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libsasl",
+    "version": "2.1.28-r9",
+    "licenses": [
+      "BSD-3-Clause-Attribution",
+      "BSD-4-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libssl3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libstdc++",
+    "version": "15.2.0-r9",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libunistring",
+    "version": "1.4.2-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "liburing",
+    "version": "2.15-r0",
+    "licenses": [
+      "LGPL-2.1-or-later",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libuuid",
+    "version": "2.42.4-r3",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libverto",
+    "version": "0.3.2-r2",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libxml2",
+    "version": "2.13.9-r5",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "libxslt",
+    "version": "1.1.43-r4",
+    "licenses": [
+      "X-11"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "llvm22-libs",
+    "version": "22.1.8-r1",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "lz4-libs",
+    "version": "1.10.0-r1",
+    "licenses": [
+      "BSD-2-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "musl",
+    "version": "1.2.6-r7",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "musl-utils",
+    "version": "1.2.6-r7",
+    "licenses": [
+      "MIT",
+      "BSD-2-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "ncurses-terminfo-base",
+    "version": "6.6_p20261114-r0",
+    "licenses": [
+      "X-11"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "nghttp2-libs",
+    "version": "1.71.0-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "nss_wrapper",
+    "version": "1.1.12-r1",
+    "licenses": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "readline",
+    "version": "8.3.3-r1",
+    "licenses": [
+      "GPL-3.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "scanelf",
+    "version": "1.3.11-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "ssl_client",
+    "version": "1.38.0-r9",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "su-exec",
+    "version": "0.3-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "tzdata",
+    "version": "2026f-r0",
+    "licenses": [
+      "Public-Domain"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "xz-libs",
+    "version": "5.8.5-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "0BSD",
+      "Public-Domain",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "zlib",
+    "version": "1.4-r0",
+    "licenses": [
+      "Zlib"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "zstd",
+    "version": "1.6.0-r1",
+    "licenses": [
+      "BSD-3-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-postgres",
+    "digest": "sha256:69c54de4e046a61676220970eef6a59ce72059f3ce3394e201f3be33551e864e",
+    "name": "zstd-libs",
+    "version": "1.6.0-r1",
+    "licenses": [
+      "BSD-3-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": ".redis-rundeps",
+    "version": "20261208.182129",
+    "licenses": []
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "alpine-baselayout",
+    "version": "3.7.2-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "alpine-baselayout-data",
+    "version": "3.7.2-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "alpine-keys",
+    "version": "2.6-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "alpine-release",
+    "version": "3.23.8-r0",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "apk-tools",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "busybox",
+    "version": "1.37.0-r31",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "busybox-binsh",
+    "version": "1.37.0-r31",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "ca-certificates-bundle",
+    "version": "20261020-r0",
+    "licenses": [
+      "MPL-2.0",
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libapk",
+    "version": "3.0.9-r0",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libcap-ng",
+    "version": "0.8.5-r0",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libcrypto3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libgcc",
+    "version": "15.2.0-r2",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libssl3",
+    "version": "3.5.10-r0",
+    "licenses": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "libstdc++",
+    "version": "15.2.0-r2",
+    "licenses": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "musl",
+    "version": "1.2.5-r24",
+    "licenses": [
+      "MIT"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "musl-utils",
+    "version": "1.2.5-r24",
+    "licenses": [
+      "MIT",
+      "BSD-2-Clause",
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "scanelf",
+    "version": "1.3.8-r2",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "setpriv",
+    "version": "2.41.6-r1",
+    "licenses": [
+      "GPL-2.0-or-later"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "ssl_client",
+    "version": "1.37.0-r31",
+    "licenses": [
+      "GPL-2.0-only"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "tzdata",
+    "version": "2026f-r0",
+    "licenses": [
+      "Public-Domain"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "zlib",
+    "version": "1.4-r0",
+    "licenses": [
+      "Zlib"
+    ]
+  },
+  {
+    "image": "resolveops-redis",
+    "digest": "sha256:523a6e6727923dbdadc43672b096d0a2003eff66c0cc64fea44c8e802649a180",
+    "name": "zstd-libs",
+    "version": "1.6.0-r1",
+    "licenses": [
+      "BSD-3-Clause",
+      "GPL-2.0-or-later"
+    ]
+  }
+]
