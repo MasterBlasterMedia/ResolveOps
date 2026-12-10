@@ -77,7 +77,7 @@ jobs:
         run: |
           mkdir /tmp/resolveops-source
           git archive HEAD | tar -x -C /tmp/resolveops-source
-          docker run --rm -v /tmp/resolveops-source:/workspace:ro aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --scanners secret --exit-code 1 /workspace
+          docker run --rm -v /tmp/resolveops-source:/workspace:ro aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --scanners secret --offline-scan --exit-code 1 /workspace
   publish:
     if: startsWith(github.ref, 'refs/tags/v')
     needs: [backend,frontend,browser-and-containers,secret-scan]
