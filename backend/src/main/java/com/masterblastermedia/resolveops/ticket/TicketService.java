@@ -183,7 +183,7 @@ public class TicketService {
       t.setResolutionDueAt(deadlines.resolution());
       t.setEscalated(false);
     }
-    if (input.status() == TicketStatus.REOPENED) {
+    if (input.status() == TicketStatus.REOPENED && t.getStatus() != TicketStatus.REOPENED) {
       t.setResolvedAt(null);
       t.setRespondedAt(null);
     }
@@ -221,6 +221,8 @@ public class TicketService {
     current.requireStaff();
     var t = authorized(id);
     if (t.getVersion() != version) throw BusinessException.conflict("Ticket changed");
+    if (t.getStatus() == TicketStatus.RESOLVED || t.getStatus() == TicketStatus.CLOSED)
+      throw BusinessException.conflict("Resolved tickets must be reopened before escalation");
     if (!t.getEscalated()) {
       t.setEscalated(true);
       t.setUpdatedAt(Instant.now());

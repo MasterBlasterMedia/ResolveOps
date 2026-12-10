@@ -31,6 +31,10 @@ public class ReportingService {
     boolean all = actor.getRole() != Role.EMPLOYEE;
     String scope = " WHERE (? OR t.requester_id=?) AND t.created_at>=? AND t.created_at<? ";
     Object[] args = {all, actor.getId(), start, end};
+    // The operational snapshot includes old outstanding tickets. Report cards use the selected
+    // creation-date cohort, consistently with their charts and export.
+    String metricScope = report ? scope : " WHERE (? OR t.requester_id=?) ";
+    Object[] metricArgs = report ? args : new Object[] {all, actor.getId()};
     var metrics =
         jdbc.queryForMap(
             "SELECT count(*) FILTER(WHERE status NOT IN ('RESOLVED','CLOSED')) AS"
@@ -43,8 +47,8 @@ public class ReportingService {
                 + " average_resolution_hours,round(100.0*count(*) FILTER(WHERE"
                 + " resolved_at<=resolution_due_at)/nullif(count(*) FILTER(WHERE resolved_at IS NOT"
                 + " NULL),0),1) AS sla_compliance FROM tickets t"
-                + scope,
-            args);
+                + metricScope,
+            metricArgs);
     metrics.put(
         "active_assets",
         jdbc.queryForObject(

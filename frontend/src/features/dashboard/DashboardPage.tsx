@@ -115,7 +115,7 @@ export default function DashboardPage({
       title: "Reporting window",
       icon: <CalendarTodayOutlined />,
       color: "#7186a3",
-      note: report ? "Selected date range" : "Rolling 30-day view",
+      note: report ? "Selected date range" : "Today plus previous 30 days",
     },
   ];
   return (
@@ -183,6 +183,11 @@ export default function DashboardPage({
         </div>
       )}
       {exportError && <Alert severity="error">{exportError}</Alert>}
+      <Typography color="text.secondary" sx={{ fontSize: 12, mb: 2 }}>
+        {report
+          ? "Ticket cards and charts use the selected creation-date cohort. Asset totals and critical incidents are current snapshots."
+          : "Operational cards include all authorized tickets. Charts show tickets created in the displayed window."}
+      </Typography>
       {data.isPending ? (
         <Loading />
       ) : data.error ? (
@@ -525,6 +530,19 @@ export default function DashboardPage({
                       >
                         <Typography sx={{ fontSize: 13 }}>
                           {label(row.name)}
+                          {section === "asset_lifecycle" && (
+                            <Typography
+                              component="span"
+                              sx={{
+                                display: "block",
+                                fontSize: 12,
+                                color: "text.secondary",
+                              }}
+                            >
+                              {row.expired_warranties ?? 0} expired warranties ·{" "}
+                              {row.average_age_days ?? 0} days average age
+                            </Typography>
+                          )}
                         </Typography>
                         <strong>{row.value}</strong>
                       </Box>

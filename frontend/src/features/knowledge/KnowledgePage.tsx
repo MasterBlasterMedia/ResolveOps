@@ -2,6 +2,9 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
   Alert,
+  Accordion,
+  AccordionSummary,
+  AccordionDetails,
   Box,
   Button,
   Chip,
@@ -203,6 +206,21 @@ export default function KnowledgePage() {
               content.
             </Alert>
           )}
+          {versions.error && <Failure error={versions.error} />}
+          {staff(actor.role) &&
+            versions.data?.map((version) => (
+              <Accordion key={String(version.version)}>
+                <AccordionSummary>
+                  Version {Number(version.version) + 1} ·{" "}
+                  {String(version.title)}
+                </AccordionSummary>
+                <AccordionDetails>
+                  <Typography className="prose">
+                    {String(version.body)}
+                  </Typography>
+                </AccordionDetails>
+              </Accordion>
+            ))}
         </DialogContent>
         <DialogActions>
           <Button onClick={() => setSelected(undefined)}>Close</Button>

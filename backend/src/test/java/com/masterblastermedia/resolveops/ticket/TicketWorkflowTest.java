@@ -52,7 +52,17 @@ class TicketWorkflowTest {
   @ParameterizedTest
   @EnumSource(TicketStatus.class)
   void editingWithoutTransitionIsAllowed(TicketStatus status) {
-    assertDoesNotThrow(() -> TicketWorkflow.validate(status, status, "", null, now));
+    assertDoesNotThrow(
+        () -> TicketWorkflow.validate(status, status, "Preserved resolution", null, now));
+  }
+
+  @ParameterizedTest
+  @EnumSource(
+      value = TicketStatus.class,
+      names = {"RESOLVED", "CLOSED"})
+  void completedTicketsCannotLoseTheirResolution(TicketStatus status) {
+    assertThrows(
+        BusinessException.class, () -> TicketWorkflow.validate(status, status, " ", now, now));
   }
 
   @Test

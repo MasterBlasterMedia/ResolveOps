@@ -27,6 +27,7 @@ services:
       DATABASE_USER: resolveops
       DATABASE_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique PostgreSQL password}
       REDIS_HOST: redis
+      FORWARD_HEADERS_STRATEGY: framework
       ADMIN_EMAIL: ${ADMIN_EMAIL:?Set an administrator email}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set a unique administrator password of at least 14 characters}
       COOKIE_SECURE: 'true'

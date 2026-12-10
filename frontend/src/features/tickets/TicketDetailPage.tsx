@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
@@ -37,6 +37,11 @@ export default function TicketDetailPage() {
   const [escalating, setEscalating] = useState(false);
   const [body, setBody] = useState("");
   const [internal, setInternal] = useState(false);
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const timer = window.setInterval(() => setNow(Date.now()), 30000);
+    return () => window.clearInterval(timer);
+  }, []);
   const result = useQuery({
     queryKey: ["ticket", id],
     queryFn: () => api<Ticket>(`/tickets/${id}`),
@@ -80,7 +85,7 @@ export default function TicketDetailPage() {
     return <Failure error={result.error} retry={() => void result.refetch()} />;
   const ticket = result.data;
   const remaining = Math.round(
-    (Date.parse(ticket.resolutionDueAt) - Date.now()) / 60000,
+    (Date.parse(ticket.resolutionDueAt) - now) / 60000,
   );
   return (
     <>
@@ -104,15 +109,17 @@ export default function TicketDetailPage() {
         </div>
         {actor.role !== "DEMO" && (
           <Stack direction="row" spacing={1}>
-            {staff(actor.role) && !ticket.escalated && (
-              <Button
-                color="warning"
-                variant="outlined"
-                onClick={() => setEscalating(true)}
-              >
-                Escalate
-              </Button>
-            )}
+            {staff(actor.role) &&
+              !ticket.escalated &&
+              !["RESOLVED", "CLOSED"].includes(ticket.status) && (
+                <Button
+                  color="warning"
+                  variant="outlined"
+                  onClick={() => setEscalating(true)}
+                >
+                  Escalate
+                </Button>
+              )}
             <Button variant="contained" onClick={() => setEditing(true)}>
               Edit ticket
             </Button>

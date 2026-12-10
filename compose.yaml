@@ -29,6 +29,7 @@ services:
       DATABASE_URL: jdbc:postgresql://postgres:5432/resolveops
       DATABASE_USER: resolveops
       REDIS_HOST: redis
+      FORWARD_HEADERS_STRATEGY: framework
       ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@resolveops.test}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
       DEMO_ENABLED: ${DEMO_ENABLED:-true}

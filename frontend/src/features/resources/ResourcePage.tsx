@@ -308,6 +308,9 @@ function ResourceContent({ kind }: { kind: string }) {
                 ))}
             </Box>
           )}
+          {detail.isError && (
+            <Failure error={detail.error} retry={() => void detail.refetch()} />
+          )}
           {token && (
             <Alert severity="info" sx={{ mt: 2 }}>
               Single-use recovery token (15 minutes):{" "}

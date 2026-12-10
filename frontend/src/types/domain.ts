@@ -54,6 +54,8 @@ export interface ChartPoint {
   name: string;
   value: number;
   resolved?: number;
+  expired_warranties?: number;
+  average_age_days?: number;
 }
 export interface DashboardData {
   metrics: Record<string, number | null>;

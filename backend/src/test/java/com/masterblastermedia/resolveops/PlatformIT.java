@@ -179,6 +179,150 @@ class PlatformIT {
   }
 
   @Test
+  void dashboardCountsOldOutstandingTicketsAndTodaysResolutions() throws Exception {
+    Client c = new Client();
+    c.demo();
+    var metrics = c.get("/dashboard").get("metrics");
+    assertEquals(
+        jdbc.queryForObject(
+            "SELECT count(*) FROM tickets WHERE status NOT IN ('RESOLVED','CLOSED')", Long.class),
+        metrics.get("open_tickets").asLong());
+    assertEquals(
+        jdbc.queryForObject(
+            "SELECT count(*) FROM tickets WHERE resolved_at>=date_trunc('day',now() AT TIME ZONE"
+                + " 'UTC') AT TIME ZONE 'UTC'",
+            Long.class),
+        metrics.get("resolved_today").asLong());
+    assertTrue(
+        jdbc.queryForObject(
+                "SELECT count(*) FROM tickets WHERE status='OPEN' AND created_at<now()-interval '31"
+                    + " days'",
+                Integer.class)
+            > 0);
+  }
+
+  @Test
+  void reopenedEditsPreserveResponseAndCompletedTicketsRejectEscalation() throws Exception {
+    Client c = new Client();
+    c.login("admin@example.test");
+    var ticket = c.write("/tickets", "POST", newTicket(), 201);
+    long id = ticket.get("id").asLong();
+    ticket = c.write("/tickets/" + id, "PUT", update(ticket, "IN_PROGRESS"), 200);
+    ticket = c.write("/tickets/" + id, "PUT", update(ticket, "RESOLVED"), 200);
+    assertEquals(
+        409,
+        c.request(
+                "POST",
+                "/tickets/" + id + "/escalate",
+                Map.of("version", ticket.get("version").asLong()),
+                true)
+            .statusCode());
+    ticket = c.write("/tickets/" + id, "PUT", update(ticket, "REOPENED"), 200);
+    // Compare persisted timestamps on both sides: PostgreSQL rounds nanoseconds to microseconds.
+    ticket = c.get("/tickets/" + id);
+    var responded = ticket.get("respondedAt");
+    ticket = c.write("/tickets/" + id, "PUT", update(ticket, "REOPENED"), 200);
+    assertEquals(responded, ticket.get("respondedAt"));
+  }
+
+  @Test
+  void ticketCsvHonorsAssignmentFilter() throws Exception {
+    Client c = new Client();
+    c.login("employee004@example.test");
+    var export = c.request("GET", "/tickets/export?mine=true&sort=title", null, false);
+    assertEquals(200, export.statusCode());
+    var expected = c.get("/tickets?mine=true&sort=title&size=100").get("items");
+    assertEquals(expected.size() + 1, export.body().lines().count());
+    for (var ticket : expected)
+      assertTrue(export.body().contains("\"" + ticket.get("id").asLong() + "\","));
+  }
+
+  @Test
+  void literalSearchAndBoundedInputAreConsistent() throws Exception {
+    Client c = new Client();
+    c.demo();
+    assertEquals(0, c.get("/incidents?search=%25").get("total").asInt());
+    assertEquals(0, c.get("/knowledge-articles?search=%25").get("total").asInt());
+    assertEquals(
+        400, c.request("GET", "/incidents?search=" + "a".repeat(181), null, false).statusCode());
+    assertEquals(
+        400,
+        c.request("GET", "/knowledge-articles?search=" + "a".repeat(181), null, false)
+            .statusCode());
+  }
+
+  @Test
+  void invalidTimezoneReturnsClientError() throws Exception {
+    Client c = new Client();
+    c.login("admin@example.test");
+    assertEquals(
+        400,
+        c.request(
+                "PUT",
+                "/sla-policies/LOW",
+                Map.of(
+                    "responseMinutes",
+                    10,
+                    "resolutionMinutes",
+                    20,
+                    "escalationMinutes",
+                    5,
+                    "timezone",
+                    "Invalid/Timezone",
+                    "businessStart",
+                    9,
+                    "businessEnd",
+                    17,
+                    "businessDaysOnly",
+                    true,
+                    "holidays",
+                    List.of()),
+                true)
+            .statusCode());
+  }
+
+  @Test
+  void simultaneousUpdatesHaveExactlyOneWinner() throws Exception {
+    Client c = new Client();
+    c.login("admin@example.test");
+    var ticket = c.write("/tickets", "POST", newTicket(), 201);
+    var path = "/tickets/" + ticket.get("id").asLong();
+    var body = update(ticket, "ASSIGNED");
+    var start = new java.util.concurrent.CountDownLatch(1);
+    try (var executor = java.util.concurrent.Executors.newVirtualThreadPerTaskExecutor()) {
+      var tasks = new ArrayList<java.util.concurrent.Future<Integer>>();
+      for (int i = 0; i < 2; i++)
+        tasks.add(
+            executor.submit(
+                () -> {
+                  start.await();
+                  return c.request("PUT", path, body, true).statusCode();
+                }));
+      start.countDown();
+      var codes = new ArrayList<Integer>();
+      for (var task : tasks) codes.add(task.get());
+      Collections.sort(codes);
+      assertEquals(List.of(200, 409), codes);
+    }
+    assertEquals(
+        1,
+        jdbc.queryForObject(
+            "SELECT count(*) FROM audit_events WHERE resource_type='ticket' AND resource_id=? AND"
+                + " action='UPDATED'",
+            Integer.class,
+            ticket.get("id").asLong()));
+  }
+
+  @Test
+  void expiredServerSessionCannotReadRecords() throws Exception {
+    Client c = new Client();
+    c.demo();
+    for (String key : Objects.requireNonNull(redis.keys("spring:session:sessions:*")))
+      redis.delete(key);
+    assertEquals(401, c.request("GET", "/tickets", null, false).statusCode());
+  }
+
+  @Test
   void csrfIsRequiredEvenForLogin() throws Exception {
     assertEquals(403, new Client().request("POST", "/auth/demo", null, false).statusCode());
   }
@@ -799,4 +943,3 @@ class PlatformIT {
     employee.write("/tickets/" + ticket.get("id").asLong(), "PUT", body, 200);
   }
 }
-

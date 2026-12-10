@@ -19,11 +19,12 @@ public final class TicketWorkflow {
 
   public static void validate(
       TicketStatus from, TicketStatus to, String resolution, Instant resolvedAt, Instant now) {
-    if (from == to) return;
-    if (!TRANSITIONS.get(from).contains(to))
+    if (from != to && !TRANSITIONS.get(from).contains(to))
       throw BusinessException.conflict("Cannot move from " + from + " to " + to);
-    if (to == TicketStatus.RESOLVED && (resolution == null || resolution.isBlank()))
+    if ((to == TicketStatus.RESOLVED || to == TicketStatus.CLOSED)
+        && (resolution == null || resolution.isBlank()))
       throw BusinessException.invalid("Resolution details are required");
+    if (from == to) return;
     if (to == TicketStatus.REOPENED
         && (resolvedAt == null || resolvedAt.plus(Duration.ofDays(14)).isBefore(now)))
       throw BusinessException.conflict("Tickets can only reopen within 14 days of resolution");

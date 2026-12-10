@@ -35,8 +35,12 @@ export function DataTable<T>({
 }) {
   return (
     <Paper variant="outlined">
-      <TableContainer>
-        <Table aria-label="Records">
+      <TableContainer
+        tabIndex={0}
+        role="region"
+        aria-label="Scrollable records"
+      >
+        <Table aria-label="Records" sx={{ minWidth: 650 }}>
           <TableHead>
             <TableRow>
               {columns.map((c) => (

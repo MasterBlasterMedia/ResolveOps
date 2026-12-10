@@ -47,10 +47,21 @@ public class ApiExceptionHandler {
   @ExceptionHandler({
     HttpMessageNotReadableException.class,
     MethodArgumentTypeMismatchException.class,
+    java.time.DateTimeException.class,
     IllegalArgumentException.class
   })
   ProblemDetail malformed(Exception e, HttpServletRequest r) {
     return problem(HttpStatus.BAD_REQUEST, "Invalid request value", r);
+  }
+
+  @ExceptionHandler({
+    org.springframework.dao.DataAccessResourceFailureException.class,
+    org.springframework.transaction.CannotCreateTransactionException.class,
+    org.springframework.dao.QueryTimeoutException.class
+  })
+  ProblemDetail unavailable(Exception e, HttpServletRequest r) {
+    return problem(
+        HttpStatus.SERVICE_UNAVAILABLE, "Service temporarily unavailable. Please retry.", r);
   }
 
   private ProblemDetail problem(HttpStatus status, String detail, HttpServletRequest r) {

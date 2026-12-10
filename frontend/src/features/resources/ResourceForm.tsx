@@ -42,7 +42,9 @@ export default function ResourceForm({
   const defaults = Object.fromEntries(
     definition.fields.map((f) => [
       f.name,
-      String(record?.[f.source ?? f.name] ?? f.default ?? ""),
+      f.type === "date"
+        ? String(record?.[f.source ?? f.name] ?? f.default ?? "").slice(0, 10)
+        : String(record?.[f.source ?? f.name] ?? f.default ?? ""),
     ]),
   );
   const schema = useMemo(
@@ -117,12 +119,19 @@ export default function ResourceForm({
       await cache.invalidateQueries({ queryKey: [kind] });
       await cache.invalidateQueries({ queryKey: ["directory"] });
       await cache.invalidateQueries({ queryKey: ["dashboard"] });
+      if (kind === "knowledge-articles")
+        await cache.invalidateQueries({ queryKey: ["article-versions"] });
       onClose();
     },
   });
   return (
     <form onSubmit={form.handleSubmit((values) => mutation.mutate(values))}>
       <DialogContent>
+        {(directory.error || departments.error) && (
+          <Alert severity="error">
+            Directory options could not load. Close and retry before saving.
+          </Alert>
+        )}
         <div className="form-grid">
           {definition.fields.map((field) => {
             const options =

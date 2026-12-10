@@ -40,21 +40,22 @@ public class KnowledgeService {
   public PageResponse<Map<String, Object>> list(String search, int page, int size) {
     PageResponse.validate(page, size);
     boolean staff = current.get().getRole().staff();
-    String term = "%" + search.replace("%", "").replace("_", "") + "%";
+    if (search.length() > 180) throw BusinessException.invalid("Search is too long");
+    String term = "%" + search.replace("!", "!!").replace("%", "!%").replace("_", "!_") + "%";
     return new PageResponse<>(
         jdbc.queryForList(
             "SELECT"
                 + " k.id,k.title,k.body,k.category,k.tags,k.status,k.author_id,k.version,k.updated_at,u.display_name"
                 + " AS author_name FROM knowledge_articles k JOIN users u ON u.id=k.author_id WHERE"
                 + " (? OR k.status='PUBLISHED') AND (k.title||' '||k.body||' '||k.tags) ILIKE ?"
-                + " ORDER BY k.updated_at DESC LIMIT ? OFFSET ?",
+                + " ESCAPE '!' ORDER BY k.updated_at DESC LIMIT ? OFFSET ?",
             staff,
             term,
             size,
             page * size),
         jdbc.queryForObject(
             "SELECT count(*) FROM knowledge_articles WHERE (? OR status='PUBLISHED') AND (title||'"
-                + " '||body||' '||tags) ILIKE ?",
+                + " '||body||' '||tags) ILIKE ? ESCAPE '!'",
             Long.class,
             staff,
             term),

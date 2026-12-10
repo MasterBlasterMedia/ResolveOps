@@ -72,8 +72,10 @@ public class TicketController {
   ResponseEntity<String> export(
       @RequestParam(defaultValue = "") String search,
       @RequestParam(required = false) TicketStatus status,
-      @RequestParam(required = false) Priority priority) {
-    var data = service.list(search, status, priority, false, 0, 100, "created");
+      @RequestParam(required = false) Priority priority,
+      @RequestParam(defaultValue = "false") boolean mine,
+      @RequestParam(defaultValue = "created") String sort) {
+    var data = service.list(search, status, priority, mine, 0, 100, sort);
     var csv = new StringBuilder(Csv.row(List.of("ID", "Title", "Priority", "Status", "Created")));
     data.items()
         .forEach(

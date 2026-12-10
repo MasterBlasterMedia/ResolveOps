@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from "react";
+import { lazy, Suspense, useMemo, useState, useEffect } from "react";
 import {
   CssBaseline,
   ThemeProvider,
@@ -6,8 +6,8 @@ import {
   Container,
 } from "@mui/material";
 import { Navigate, Route, Routes } from "react-router-dom";
-import { useQuery } from "@tanstack/react-query";
-import { api, ApiError } from "../services/api";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { api, ApiError, SESSION_EXPIRED } from "../services/api";
 import type { SessionUser } from "../types/domain";
 import { SessionContext } from "../hooks/useSession";
 import { Loading, Failure } from "../components/Feedback";
@@ -22,6 +22,18 @@ const ResourcePage = lazy(() => import("../features/resources/ResourcePage"));
 const KnowledgePage = lazy(() => import("../features/knowledge/KnowledgePage"));
 const AboutPage = lazy(() => import("../features/about/AboutPage"));
 export default function App() {
+  const cache = useQueryClient();
+  useEffect(() => {
+    const expire = () => {
+      // Clear private cached records before showing another account's sign-in screen.
+      cache.removeQueries({
+        predicate: (query) => query.queryKey[0] !== "session",
+      });
+      cache.setQueryData(["session"], null);
+    };
+    window.addEventListener(SESSION_EXPIRED, expire);
+    return () => window.removeEventListener(SESSION_EXPIRED, expire);
+  }, [cache]);
   const [dark, setDark] = useState(
     () => localStorage.getItem("resolveops-theme") === "dark",
   );
@@ -31,6 +43,8 @@ export default function App() {
         palette: {
           mode: dark ? "dark" : "light",
           primary: { main: dark ? "#78a5ff" : "#245ce0" },
+          info: { main: dark ? "#4fc3f7" : "#006da8" },
+          warning: { main: dark ? "#ffb74d" : "#a84b00" },
           background: {
             default: dark ? "#111b2b" : "#f5f7fb",
             paper: dark ? "#19263a" : "#ffffff",

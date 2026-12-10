@@ -8,6 +8,21 @@ export class ApiError extends Error {
   }
 }
 let csrf: { token: string; headerName: string } | undefined;
+export const SESSION_EXPIRED = "resolveops:session-expired";
+async function handleAuthenticationFailure(path: string, status: number) {
+  if (path.startsWith("/auth/") && path !== "/auth/me") return;
+  let expired = status === 401 || (path === "/auth/me" && status === 403);
+  if (status === 403 && !expired) {
+    const session = await fetch("/api/v1/auth/me", {
+      credentials: "same-origin",
+    }).catch(() => null);
+    expired = session?.status === 401 || session?.status === 403;
+  }
+  if (expired) {
+    csrf = undefined;
+    window.dispatchEvent(new Event(SESSION_EXPIRED));
+  }
+}
 export async function refreshCsrf() {
   const response = await fetch("/api/v1/auth/csrf", {
     credentials: "same-origin",
@@ -36,6 +51,7 @@ export async function api<T>(
     headers,
   });
   if (!response.ok) {
+    await handleAuthenticationFailure(path, response.status);
     const problem = (await response.json().catch(() => ({}))) as {
       detail?: string;
       title?: string;
@@ -59,7 +75,10 @@ export const send = <T>(path: string, method: string, body?: unknown) =>
   });
 export async function download(path: string, filename: string) {
   const response = await fetch(`/api/v1${path}`);
-  if (!response.ok) throw new ApiError(response.status, "Export failed");
+  if (!response.ok) {
+    await handleAuthenticationFailure(path, response.status);
+    throw new ApiError(response.status, "Export failed");
+  }
   const url = URL.createObjectURL(await response.blob());
   const link = document.createElement("a");
   link.href = url;

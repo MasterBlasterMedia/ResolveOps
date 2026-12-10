@@ -38,8 +38,14 @@ public class ReportingController {
             map.forEach((key, v) -> csv.append(Csv.row(Arrays.asList(section, key, v))));
           else if (value instanceof List<?> list && !section.equals("activity"))
             for (Object entry : list)
-              if (entry instanceof Map<?, ?> row)
+              if (entry instanceof Map<?, ?> row) {
                 csv.append(Csv.row(Arrays.asList(section, row.get("name"), row.get("value"))));
+                for (String extra : List.of("resolved", "expired_warranties", "average_age_days"))
+                  if (row.containsKey(extra))
+                    csv.append(
+                        Csv.row(
+                            Arrays.asList(section + ":" + extra, row.get("name"), row.get(extra))));
+              }
         });
     return ResponseEntity.ok()
         .header("Content-Disposition", "attachment; filename=resolveops-report.csv")

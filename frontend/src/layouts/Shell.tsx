@@ -65,6 +65,7 @@ export default function Shell({
   const [search, setSearch] = useState("");
   const [anchor, setAnchor] = useState<HTMLElement | null>(null);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
+  const [notificationError, setNotificationError] = useState("");
   const notifications = useQuery({
     queryKey: ["notifications"],
     queryFn: () => api<DataRecord[]>("/notifications"),
@@ -349,6 +350,11 @@ export default function Shell({
           {logout.error && (
             <Alert severity="error">{logout.error.message}</Alert>
           )}
+          {notificationError && (
+            <Alert severity="error" onClose={() => setNotificationError("")}>
+              {notificationError}
+            </Alert>
+          )}
           {children}
           <Box
             sx={{
@@ -398,10 +404,14 @@ export default function Shell({
                   navigate(String(n.link));
                   setNotificationsOpen(false);
                   if (user.role !== "DEMO") {
-                    await send("/notifications/" + n.id + "/read", "POST");
-                    await cache.invalidateQueries({
-                      queryKey: ["notifications"],
-                    });
+                    try {
+                      await send("/notifications/" + n.id + "/read", "POST");
+                      await cache.invalidateQueries({
+                        queryKey: ["notifications"],
+                      });
+                    } catch (error) {
+                      setNotificationError((error as Error).message);
+                    }
                   }
                 }}
               >

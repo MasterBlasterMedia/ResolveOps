@@ -23,7 +23,12 @@ import { Loading, Failure } from "../../components/Feedback";
 import TicketForm from "./TicketForm";
 export default function TicketListPage() {
   const [params, setParams] = useSearchParams();
-  const [page, setPage] = useState(0);
+  const page = Math.max(0, Number(params.get("page")) || 0);
+  const setPage = (value: number) => {
+    const next = new URLSearchParams(params);
+    next.set("page", String(value));
+    setParams(next);
+  };
   const [creating, setCreating] = useState(false);
   const [exportError, setExportError] = useState("");
   const user = useSession();
@@ -31,14 +36,14 @@ export default function TicketListPage() {
   const query = params.toString();
   const result = useQuery({
     queryKey: ["tickets", query, page],
-    queryFn: () => api<Page<Ticket>>(`/tickets?${query}&page=${page}`),
+    queryFn: () => api<Page<Ticket>>(`/tickets?${query}`),
   });
   const filter = (name: string, value: string) => {
     const next = new URLSearchParams(params);
     if (value) next.set(name, value);
     else next.delete(name);
+    next.delete("page");
     setParams(next);
-    setPage(0);
   };
   return (
     <>

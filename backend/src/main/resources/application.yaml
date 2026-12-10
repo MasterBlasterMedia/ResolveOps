@@ -21,6 +21,8 @@ spring:
     deserialization:
       fail-on-unknown-properties: true
 server:
+  # Enable only behind the supplied private Nginx gateway, which replaces forwarding headers.
+  forward-headers-strategy: ${FORWARD_HEADERS_STRATEGY:none}
   port: 8081
   servlet:
     session:

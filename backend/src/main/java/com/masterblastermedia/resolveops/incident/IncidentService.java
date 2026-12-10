@@ -59,16 +59,18 @@ public class IncidentService {
   public PageResponse<Map<String, Object>> list(String search, int page, int size) {
     read();
     PageResponse.validate(page, size);
-    String term = "%" + search.replace("%", "").replace("_", "") + "%";
+    if (search.length() > 180) throw BusinessException.invalid("Search is too long");
+    String term = "%" + search.replace("!", "!!").replace("%", "!%").replace("_", "!_") + "%";
     return new PageResponse<>(
         jdbc.queryForList(
             "SELECT i.*,u.display_name AS owner_name FROM incidents i JOIN users u ON"
-                + " u.id=i.owner_id WHERE i.title ILIKE ? ORDER BY i.created_at DESC LIMIT ? OFFSET"
-                + " ?",
+                + " u.id=i.owner_id WHERE i.title ILIKE ? ESCAPE '!' ORDER BY i.created_at DESC"
+                + " LIMIT ? OFFSET ?",
             term,
             size,
             page * size),
-        jdbc.queryForObject("SELECT count(*) FROM incidents WHERE title ILIKE ?", Long.class, term),
+        jdbc.queryForObject(
+            "SELECT count(*) FROM incidents WHERE title ILIKE ? ESCAPE '!'", Long.class, term),
         page,
         size);
   }
