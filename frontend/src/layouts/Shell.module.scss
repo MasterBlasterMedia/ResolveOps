@@ -1,0 +1,75 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  background: #101e35;
+  color: #9caec7;
+  border-right: 0 !important;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 24px;
+  color: white;
+  font-size: 22px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+.mark {
+  background: #3b73ee;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 24px;
+}
+.workspace {
+  padding: 14px 16px;
+  margin: 0 16px 24px;
+  border: 1px solid #2b3a51;
+  border-radius: 10px;
+}
+.navLabel {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+  padding: 8px 26px;
+  color: #8194b1;
+}
+.footer {
+  margin-top: auto;
+  padding: 22px;
+  border-top: 1px solid #2a3850;
+  font-size: 12px;
+}
+.main {
+  flex: 1;
+  min-width: 0;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 78px;
+  padding: 0 38px;
+  border-bottom: 1px solid rgba(125, 145, 177, 0.18);
+}
+.content {
+  padding: 32px 38px;
+  max-width: 1660px;
+  margin: auto;
+}
+@media (max-width: 700px) {
+  .topbar {
+    padding: 0 16px;
+  }
+  .content {
+    padding: 22px 16px;
+  }
+}

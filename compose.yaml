@@ -1,0 +1,66 @@
+name: resolveops
+services:
+  password-init:
+    image: alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+    command: ["sh", "-ec", "if [ ! -s /secrets/database-password ]; then head -c 48 /dev/urandom | base64 > /secrets/database-password; chmod 644 /secrets/database-password; fi"]
+    volumes: ["database-secret:/secrets"]
+    network_mode: none
+  postgres:
+    build: {context: infrastructure/docker, dockerfile: postgres.Dockerfile}
+    environment:
+      POSTGRES_DB: resolveops
+      POSTGRES_USER: resolveops
+      POSTGRES_PASSWORD_FILE: /run/resolveops/database-password
+    volumes: ["postgres-data:/var/lib/postgresql", "database-secret:/run/resolveops:ro"]
+    depends_on:
+      password-init: {condition: service_completed_successfully}
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U resolveops -d resolveops"], interval: 5s, timeout: 5s, retries: 20}
+    networks: [data]
+    restart: unless-stopped
+  redis:
+    build: {context: infrastructure/docker, dockerfile: redis.Dockerfile}
+    command: ["redis-server", "--maxmemory", "128mb", "--maxmemory-policy", "noeviction", "--save", "", "--appendonly", "no"]
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, timeout: 3s, retries: 20}
+    networks: [data]
+    restart: unless-stopped
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/resolveops
+      DATABASE_USER: resolveops
+      REDIS_HOST: redis
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@resolveops.test}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      DEMO_ENABLED: ${DEMO_ENABLED:-true}
+      SEED_ENABLED: ${SEED_ENABLED:-true}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    volumes: ["database-secret:/run/resolveops:ro"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    networks: [data,web]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      backend: {condition: service_healthy}
+    networks: [web]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp,/var/cache/nginx,/var/run]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+networks:
+  data: {internal: true}
+  web:
+volumes:
+  postgres-data:
+  database-secret:
+

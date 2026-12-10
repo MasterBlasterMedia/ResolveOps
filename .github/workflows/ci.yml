@@ -1,0 +1,97 @@
+name: Verify ResolveOps
+on:
+  push:
+    branches: ['main', 'feature/**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with: {distribution: temurin, java-version: '21', cache: maven}
+      - name: Unit, integration, migration and coverage checks
+        working-directory: backend
+        run: sh mvnw -B clean verify
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with:
+          name: backend-results
+          path: |
+            backend/target/surefire-reports
+            backend/target/failsafe-reports
+            backend/target/site/jacoco
+  frontend:
+    runs-on: ubuntu-24.04
+    defaults: {run: {working-directory: frontend}}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with: {node-version: '24.15.0', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:coverage
+      - run: npm run build
+      - run: npm audit --audit-level=high
+  browser-and-containers:
+    runs-on: ubuntu-24.04
+    needs: [backend,frontend]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with: {node-version: '24.15.0', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - name: Generate ephemeral local operator credentials
+        run: |
+          umask 077
+          printf 'ADMIN_EMAIL=admin@resolveops.test\nADMIN_PASSWORD=%s\n' "$(openssl rand -hex 24)" > .env
+      - run: docker compose up --build -d --wait --wait-timeout 300
+      - run: npm ci && npx playwright install --with-deps chromium firefox webkit
+        working-directory: frontend
+      - run: npm run e2e
+        working-directory: frontend
+      - name: Database backup and restore verification
+        run: sh scripts/backup.sh && sh scripts/restore-verification.sh
+      - name: Scan application containers and dependencies
+        run: |
+          for image in resolveops-backend resolveops-frontend resolveops-postgres resolveops-redis; do
+            docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/ aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 "$image"
+          done
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with: {name: browser-results, path: frontend/playwright-report}
+      - run: docker compose down --volumes
+        if: always()
+  secret-scan:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Scan tracked source for secrets
+        run: |
+          mkdir /tmp/resolveops-source
+          git archive HEAD | tar -x -C /tmp/resolveops-source
+          docker run --rm -v /tmp/resolveops-source:/workspace:ro aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --scanners secret --exit-code 1 /workspace
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [backend,frontend,browser-and-containers,secret-scan]
+    runs-on: ubuntu-24.04
+    environment: release
+    permissions: {contents: read, packages: write}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9
+        with: {registry: ghcr.io, username: '${{ github.actor }}', password: '${{ secrets.GITHUB_TOKEN }}'}
+      - name: Publish immutable release-tagged images
+        env: {RELEASE_TAG: '${{ github.ref_name }}'}
+        run: |
+          docker build -t "ghcr.io/masterblastermedia/resolveops-backend:$RELEASE_TAG" backend
+          docker build -f frontend/Dockerfile -t "ghcr.io/masterblastermedia/resolveops-frontend:$RELEASE_TAG" .
+          docker push "ghcr.io/masterblastermedia/resolveops-backend:$RELEASE_TAG"
+          docker push "ghcr.io/masterblastermedia/resolveops-frontend:$RELEASE_TAG"

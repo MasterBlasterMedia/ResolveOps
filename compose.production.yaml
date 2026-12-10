@@ -1,0 +1,61 @@
+# Standalone production configuration: docker compose -f compose.production.yaml up --build -d
+# Terminate HTTPS at an operator-managed reverse proxy in front of 127.0.0.1:8080.
+name: resolveops-production
+services:
+  postgres:
+    build: {context: infrastructure/docker, dockerfile: postgres.Dockerfile}
+    environment:
+      POSTGRES_DB: resolveops
+      POSTGRES_USER: resolveops
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique PostgreSQL password}
+    volumes: [postgres-data:/var/lib/postgresql]
+    networks: [data]
+    restart: unless-stopped
+    healthcheck: {test: [CMD-SHELL, 'pg_isready -U resolveops -d resolveops'], interval: 10s, timeout: 5s, retries: 10}
+    mem_limit: 1g
+  redis:
+    build: {context: infrastructure/docker, dockerfile: redis.Dockerfile}
+    command: [redis-server, --maxmemory, 256mb, --maxmemory-policy, noeviction, --save, '', --appendonly, 'no']
+    networks: [data]
+    restart: unless-stopped
+    healthcheck: {test: [CMD, redis-cli, ping], interval: 10s, timeout: 5s, retries: 10}
+    mem_limit: 384m
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/resolveops
+      DATABASE_USER: resolveops
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique PostgreSQL password}
+      REDIS_HOST: redis
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?Set an administrator email}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set a unique administrator password of at least 14 characters}
+      COOKIE_SECURE: 'true'
+      DEMO_ENABLED: ${DEMO_ENABLED:-false}
+      SEED_ENABLED: ${SEED_ENABLED:-false}
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    networks: [data,web]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 1g
+  frontend:
+    build: {context: ., dockerfile: frontend/Dockerfile}
+    ports: ['127.0.0.1:8080:8080']
+    networks: [web]
+    depends_on:
+      backend: {condition: service_healthy}
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp,/var/cache/nginx,/var/run]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 128m
+networks:
+  data: {internal: true}
+  web:
+volumes:
+  postgres-data:
