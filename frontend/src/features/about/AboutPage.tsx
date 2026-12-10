@@ -1,4 +1,5 @@
 import { Box, Button, Chip, Paper, Stack, Typography } from "@mui/material";
+import { repositoryUrl } from "./PortfolioIntroduction";
 export default function AboutPage() {
   return (
     <>
@@ -40,15 +41,20 @@ export default function AboutPage() {
             <Chip key={s} label={s} variant="outlined" />
           ))}
         </Stack>
-        <Stack direction="row" spacing={2}>
-          <Button
-            component="a"
-            href="https://github.com/MasterBlasterMedia/ResolveOps"
-            target="_blank"
-            rel="noreferrer"
-            variant="contained"
-          >
-            GitHub repository
+        <Stack direction="row" sx={{ gap: 2, flexWrap: "wrap" }}>
+          {repositoryUrl && (
+            <Button
+              component="a"
+              href={repositoryUrl}
+              target="_blank"
+              rel="noreferrer"
+              variant="contained"
+            >
+              GitHub repository
+            </Button>
+          )}
+          <Button href="/project-docs/index.html" variant="contained">
+            Technical documentation
           </Button>
           <Button
             component="a"
@@ -65,8 +71,9 @@ export default function AboutPage() {
           color="text.secondary"
           sx={{ display: "block", mt: 1 }}
         >
-          The repository link is the intended publication address; publication
-          requires owner approval.
+          {repositoryUrl
+            ? "Source and verification evidence are available in the repository."
+            : "Repository publication is pending owner approval. Technical documentation is available locally."}
         </Typography>
       </Paper>
       <Box className="resource-grid" sx={{ mt: 3 }}>
@@ -77,7 +84,7 @@ export default function AboutPage() {
           },
           {
             title: "Security by design",
-            body: "HttpOnly session cookies, CSRF protection, server-side role and resource checks, password hashing, rate limiting, and immutable operational history.",
+            body: "HttpOnly session cookies, CSRF protection, server-side role and resource checks, password hashing, rate limiting, and audited operational history.",
           },
           {
             title: "Data that tells a story",

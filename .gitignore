@@ -14,3 +14,5 @@ coverage/
 *.dump
 .DS_Store
 Thumbs.db
+frontend/public/portfolio/
+frontend/public/project-docs/

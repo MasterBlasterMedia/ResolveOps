@@ -1,9 +1,11 @@
 {
   "name": "resolveops-frontend",
-  "version": "0.1.0",
+  "version": "1.0.0-rc.1",
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "node ../scripts/prepare-portfolio.mjs",
+    "prebuild": "node ../scripts/prepare-portfolio.mjs",
     "dev": "vite --host 127.0.0.1",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b",

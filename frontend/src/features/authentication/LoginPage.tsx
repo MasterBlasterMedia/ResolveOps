@@ -16,6 +16,7 @@ import {
 import { ArrowForward, ShieldOutlined } from "@mui/icons-material";
 import { send, refreshCsrf } from "../../services/api";
 import type { SessionUser } from "../../types/domain";
+import PortfolioIntroduction from "../about/PortfolioIntroduction";
 export const loginSchema = z.object({
   email: z.email("Enter a valid email address"),
   password: z.string().min(1, "Enter your password"),
@@ -39,7 +40,12 @@ export default function LoginPage() {
       await refreshCsrf();
       return user;
     },
-    onSuccess: (user) => cache.setQueryData(["session"], user),
+    onSuccess: (user) => {
+      cache.removeQueries({
+        predicate: (query) => query.queryKey[0] !== "session",
+      });
+      cache.setQueryData(["session"], user);
+    },
   });
   const reset = useMutation({
     mutationFn: () =>
@@ -257,6 +263,7 @@ export default function LoginPage() {
           )}
         </Paper>
       </Container>
+      <PortfolioIntroduction />
     </Box>
   );
 }
