@@ -10,7 +10,7 @@ ResolveOps connects support tickets, incident response, IT assets, service-level
 
 **[Explore Local Demo →](http://localhost:8080)** · [Architecture](docs/architecture/DECISIONS.md) · [Release review](docs/qa/FINAL_RELEASE_REVIEW.md) · [Seven-minute walkthrough](docs/interview-preparation/PROJECT_WALKTHROUGH.md)
 
-The demo link points to your locally running application. Select **Explore Live Demo** on its welcome screen; no account is required. Public hosting and repository publication have not been performed. The intended repository is `MasterBlasterMedia/ResolveOps`.
+The demo link points to your locally running application. Select **Explore Live Demo** on its welcome screen; no account is required. Source is public at [MasterBlasterMedia/ResolveOps](https://github.com/MasterBlasterMedia/ResolveOps). Public demo hosting has not been deployed.
 
 ![ResolveOps operations overview](docs/screenshots/dashboard.png)
 
@@ -20,7 +20,7 @@ Service teams lose time when requests, incident decisions, asset ownership, and 
 
 ## Verified release candidate
 
-Target: **v1.0.0**, local candidate **v1.0.0-rc.1**. Publication requires owner approval; remote CI, public hosting, and registry publication are not claimed complete.
+Target: **v1.0.0**, local candidate **v1.0.0-rc.1**. Source publication was approved and completed on December 10, 2026. Follow [GitHub Actions](https://github.com/MasterBlasterMedia/ResolveOps/actions/workflows/ci.yml) for remote verification; public hosting and registry publication remain separate release gates.
 
 | Executed local check | Result |
 |---|---|
@@ -45,7 +45,7 @@ cd ResolveOps
 docker compose up --build -d
 ```
 
-The clone command becomes usable after the owner publishes the repository. For this local checkout, run the final command in the project directory.
+For an existing local checkout, run the final command in the project directory.
 
 Open **http://localhost:8080** after the containers become healthy (`docker compose ps`). Initial dependency downloads can take several minutes. Local database credentials are generated into a Docker volume; no default password is committed. PostgreSQL and Redis have no host ports.
 

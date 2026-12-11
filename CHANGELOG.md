@@ -10,7 +10,7 @@
 - Retain MIT for original source with dependency inventories and a separate binary-distribution gate.
 - Expand all 14 study guides; add fifteen exercises, separate solutions, and a timed walkthrough.
 
-Target: v1.0.0. Public source publication, remote CI, registry distribution, and hosting remain subject to [release gates](docs/qa/FINAL_RELEASE_REVIEW.md).
+Target: v1.0.0. Public source publication was approved and completed on December 10, 2026. Remote CI, registry distribution, and hosting are tracked by [release gates](docs/qa/FINAL_RELEASE_REVIEW.md).
 
 ## 0.1.0 — Unreleased
 

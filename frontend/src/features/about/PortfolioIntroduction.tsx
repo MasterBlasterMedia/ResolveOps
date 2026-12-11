@@ -8,8 +8,9 @@ import {
   Typography,
 } from "@mui/material";
 
-export const repositoryUrl = import.meta.env.VITE_REPOSITORY_URL as
-  string | undefined;
+export const repositoryUrl =
+  (import.meta.env.VITE_REPOSITORY_URL as string | undefined) ||
+  "https://github.com/MasterBlasterMedia/ResolveOps";
 
 export default function PortfolioIntroduction() {
   return (

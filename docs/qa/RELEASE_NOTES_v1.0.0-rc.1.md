@@ -1,6 +1,6 @@
 # ResolveOps v1.0.0-rc.1
 
-Local release candidate targeting **v1.0.0**. Publication is pending owner approval. No final GitHub release or public container image has been created.
+Local release candidate targeting **v1.0.0**. Source publication was approved and completed on December 10, 2026 at [MasterBlasterMedia/ResolveOps](https://github.com/MasterBlasterMedia/ResolveOps). No final GitHub release or public container image has been created.
 
 ResolveOps connects employee support requests, technician workflows, incidents, assets, knowledge, SLA commitments, notifications, and management reporting. The candidate adds an anonymous portfolio introduction and local technical references, corrects defects found during an independent code/workflow review, and records actual local verification.
 
@@ -20,6 +20,6 @@ All fourteen interview guides now reference the reviewed implementation. New mat
 
 No new schema migration was introduced by this review; existing V1/V2 remain unchanged. Back up before recreating containers. Build the candidate with `docker compose up --build -d`; an existing database and generated local credential volume are preserved.
 
-Source publication needs explicit approval. GitHub CI and remote links must be verified after publishing. Binary distribution additionally needs the documented license/notice/source gate; public hosting needs the production controls and separately approved infrastructure. See [licensing](../deployment/LICENSING.md), [operations](../deployment/OPERATIONS.md), and [hosting comparison](../deployment/HOSTING_COMPARISON.md).
+Source publication is approved. GitHub CI and remote link verification are tracked in the [final review](FINAL_RELEASE_REVIEW.md). Binary distribution additionally needs the documented license/notice/source gate; public hosting needs the production controls and separately approved infrastructure. See [licensing](../deployment/LICENSING.md), [operations](../deployment/OPERATIONS.md), and [hosting comparison](../deployment/HOSTING_COMPARISON.md).
 
 No new migration does not guarantee universal downgrade safety. Retain the prior artifact and backup, test your specific upgrade, and do not overwrite a production database with synthetic demo data.

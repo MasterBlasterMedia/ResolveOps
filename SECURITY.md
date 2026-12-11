@@ -2,7 +2,7 @@
 
 ResolveOps is a portfolio application under active development. Do not store employer, customer, or production credentials in the demo.
 
-If the intended GitHub repository is published with private vulnerability reporting enabled, use its **Security → Report a vulnerability** interface. Do not post exploitable details, tokens, or personal data in a public issue. Until publication, report findings privately to the repository owner.
+If the intended GitHub repository is published with private vulnerability reporting enabled, use its **Security → Report a vulnerability** interface. Do not post exploitable details, tokens, or personal data in a public issue.
 
 Include the affected commit, route, role, minimal synthetic reproduction, expected behavior, and impact. Never test against infrastructure you do not own or have permission to assess.
 

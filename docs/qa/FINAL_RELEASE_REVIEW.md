@@ -1,10 +1,10 @@
 # ResolveOps final release review
 
-**Decision: CONDITIONAL GO — local portfolio/source release candidate, pending explicit publication approval.**
+**Decision: CONDITIONAL GO — published portfolio/source release candidate; container and hosting gates remain.**
 
 Reviewed December 10, 2026, in `C:/Projects/ResolveOps`. Target release: **v1.0.0**; local candidate: **v1.0.0-rc.1**. The existing application and original commit history were preserved. This review and its fixes were AI-assisted; the owner's independent learning work is not claimed complete.
 
-The application is available at **http://localhost:8080**. Verified functional defects have been corrected and the local test suites pass. Public repository creation/visibility changes require the owner's approval. Remote GitHub Actions, public URLs, GHCR distribution, and hosted TLS have not been verified because publication/deployment has not occurred. This is not approval to operate on confidential organizational data.
+The application is available at **http://localhost:8080**. Verified functional defects have been corrected and the local test suites pass. The owner approved public source publication on December 10, 2026. Source is now public at [MasterBlasterMedia/ResolveOps](https://github.com/MasterBlasterMedia/ResolveOps). Remote CI verification is in progress; GHCR distribution and hosted TLS remain unverified. This is not approval to operate on confidential organizational data.
 
 ## Review scope and architecture
 
@@ -58,7 +58,7 @@ The final lockfile audit corrected two transitive version labels accidentally ch
 
 Raw Maven, Vitest, Playwright, scan, build, and recovery outputs remain in ignored `.runtime`, `backend/target`, and frontend report directories. Portable performance/query-plan evidence is tracked under [evidence](evidence/performance.json). The final browser run used the disposable review stack after adding the private test operator; the benchmark used its original 101-user dataset before that addition. The [initial report](ENGINEERING_REPORT.md) is preserved as a historical baseline, not mixed with current counts.
 
-Local Maven ran on the installed JDK 25 while compiling for Java 21. The packaged Temurin Java 21 runtime was exercised through the Docker/browser workflows. GitHub's configured Java 21 Maven job remains unexecuted until publication.
+Local Maven ran on the installed JDK 25 while compiling for Java 21. The packaged Temurin Java 21 runtime was exercised through the Docker/browser workflows. GitHub's Java 21 Maven job passed in [the first published run](https://github.com/MasterBlasterMedia/ResolveOps/actions/runs/48680456099).
 
 ## Functional QA matrix
 
@@ -108,15 +108,17 @@ README now leads with the requested project identity/stack, a wordmark, real cap
 
 Original source remains MIT licensed. Inventories cover **123 packaged Java libraries, 387 npm dependency entries, and runtime-image package declarations**. Redis 8's licensing and EPL/OS distribution considerations are explicitly documented. Public container distribution remains subject to notice/corresponding-source review. [License assessment](../deployment/LICENSING.md).
 
-Connected GitHub metadata lookup for `MasterBlasterMedia/ResolveOps` returned **404**. This means absent or inaccessible to the connected account; it is not proof that no private repository exists. No remote was created and no visibility was changed. Recheck access/existence immediately before any approved creation. Existing architecture/implementation commits are preserved; review changes use Conventional Commits. `main` and the local release-candidate tag are prepared after final verification, without rebasing the original history.
+The repository was created publicly after explicit owner approval and an existence check, then all seven reviewed commits were pushed to `main` without rewriting history. The local `v1.0.0-rc.1` tag remains unpublished. The anonymous introduction now links to the public source.
 
-After owner approval: publish reviewed source to the intended repository, set `main` as default, configure branch/release protections and private vulnerability reporting, run/verify Actions, then validate README/API/documentation links. Only publish GHCR artifacts after their distinct distribution gate; do not create final `v1.0.0` while any release gate remains unresolved.
+GitHub's first run passed backend, frontend, and the full reachable-history secret scan. Container startup exposed a retired Alpine package pin (`nginx=1.30.8-r2`); the publication follow-up updates it to the available `1.30.9-r0`. A complete follow-up run is required. Alpine package repositories can retire exact versions even when the base image digest is pinned; maintainers must update and rescan pins, or retain a package mirror for long-term reproducibility.
+
+The `release` environment requires approval from `MasterBlasterMedia`, with administrator bypass disabled. Self-review remains available for this single-owner project. Private vulnerability reporting is enabled, and GitHub secret push protection was observed enabled. Branch protection and final remote link/CI verification are still in progress. GHCR publication remains subject to its distinct license/notice/source gate; no final `v1.0.0` release or paid hosting has been created.
 
 ## Remaining risks and decision conditions
 
 **CONDITIONAL GO** is supported by actual workflow/security/concurrency regressions, passing suites, bounded measurements, and recovery evidence. No verified release-blocking application defect remains in the reviewed local scope.
 
-Conditions: explicit public-publication approval; successful remote CI and link verification; binary-license obligations before GHCR; production database least privilege and host-specific TLS/proxy/secrets/backup/monitoring before public hosting. Additional limits include single organization, read-only synthetic demo, 100-row exports, simple SLA windows, no email/SSO/attachments, last-write-wins administrative settings, partial frontend unit coverage, limited accessibility/manual exploration, and no sustained capacity or external penetration test.
+Conditions: successful remote CI and link verification; binary-license obligations before GHCR; production database least privilege and host-specific TLS/proxy/secrets/backup/monitoring before public hosting. Additional limits include single organization, read-only synthetic demo, 100-row exports, simple SLA windows, no email/SSO/attachments, last-write-wins administrative settings, partial frontend unit coverage, limited accessibility/manual exploration, and no sustained capacity or external penetration test.
 
 These conditions prevent describing the candidate as unconditionally production-ready. [Security assessment](../security/RELEASE_ASSESSMENT.md), [release notes](RELEASE_NOTES_v1.0.0-rc.1.md), and [roadmap](../development/ROADMAP.md).
 
@@ -127,5 +129,5 @@ These conditions prevent describing the candidate as unconditionally production-
 - `git fsck --full`: no integrity errors; unreachable temporary archive trees are not published history.
 - Documentation checker: 36 Markdown documents, 356 local links, zero missing targets. Full changed-file inventory contains 95 files relative to `77d9d82`.
 - Pinned actionlint: exit 0 on the final workflow. Production Compose: missing secrets rejected; required synthetic values validate without exposing secrets.
-- Local `main` and annotated `v1.0.0-rc.1` prepared at the reviewed release commit, preserving the original three commits and subsequent Conventional Commits. No remote, public visibility change, final v1.0.0 tag, or hosting purchase was performed.
-- Publication remains the required next owner decision. Configured CI is not evidence of a successful remote run.
+- Local `main` and annotated `v1.0.0-rc.1` prepared at the reviewed release commit, preserving the original three commits and subsequent Conventional Commits. Public source publication subsequently received owner approval and completed; the candidate tag stays local. No final v1.0.0 tag or hosting purchase was performed.
+- Publication approval is complete. Remote backend, frontend, and secret-scan jobs passed; full container/browser verification remains in progress after the Nginx pin correction.

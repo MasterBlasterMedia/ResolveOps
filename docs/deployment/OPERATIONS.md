@@ -46,7 +46,7 @@ This uses separate volumes and binds only `127.0.0.1:18080`. On PowerShell run `
 
 The default application disables forwarded-header interpretation; Compose explicitly enables it behind private Nginx. Nginx clears `Forwarded` and overwrites forwarded host/port/protocol/client-IP headers. An outer public TLS proxy needs separately allowlisted real-IP and HTTPS-scheme handling. Do not trust arbitrary incoming forwarded headers or directly expose the backend port.
 
-Public frontend builds can set `VITE_REPOSITORY_URL` as a Docker build argument after the repository is published. Until then, the introduction shows a pending-publication label instead of a dead link. Technical docs and third-party notices are generated from tracked files by `scripts/prepare-portfolio.mjs` during dev/build.
+Frontend builds link to the published `MasterBlasterMedia/ResolveOps` repository by default. Forks can override `VITE_REPOSITORY_URL` as a Docker build argument. Technical docs and third-party notices are generated from tracked files by `scripts/prepare-portfolio.mjs` during dev/build.
 
 The local no-cache image-layer build passed with the Maven download cache retained. It is not an air-gapped build or a second empty dependency-cache download. Pinned Alpine package availability still depends on upstream repositories.
 
