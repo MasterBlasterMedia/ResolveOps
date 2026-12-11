@@ -1811,7 +1811,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "alpine-baselayout",
     "version": "3.7.2-r1",
     "licenses": [
@@ -1820,7 +1820,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "alpine-baselayout-data",
     "version": "3.7.2-r1",
     "licenses": [
@@ -1829,7 +1829,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "alpine-keys",
     "version": "2.6-r0",
     "licenses": [
@@ -1838,7 +1838,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "alpine-release",
     "version": "3.24.4-r0",
     "licenses": [
@@ -1847,7 +1847,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "apk-tools",
     "version": "3.0.9-r0",
     "licenses": [
@@ -1856,7 +1856,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "busybox",
     "version": "1.37.0-r32",
     "licenses": [
@@ -1865,7 +1865,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "busybox-binsh",
     "version": "1.37.0-r32",
     "licenses": [
@@ -1874,7 +1874,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "ca-certificates-bundle",
     "version": "20261020-r0",
     "licenses": [
@@ -1884,7 +1884,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "libapk",
     "version": "3.0.9-r0",
     "licenses": [
@@ -1893,7 +1893,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "libcrypto3",
     "version": "3.5.10-r0",
     "licenses": [
@@ -1902,7 +1902,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "libssl3",
     "version": "3.5.10-r0",
     "licenses": [
@@ -1911,7 +1911,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "musl",
     "version": "1.2.6-r3",
     "licenses": [
@@ -1920,7 +1920,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "musl-utils",
     "version": "1.2.6-r3",
     "licenses": [
@@ -1931,16 +1931,16 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "nginx",
-    "version": "1.30.8-r2",
+    "version": "1.30.9-r0",
     "licenses": [
       "BSD-2-Clause"
     ]
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "pcre2",
     "version": "10.49-r0",
     "licenses": [
@@ -1949,7 +1949,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "scanelf",
     "version": "1.3.9-r1",
     "licenses": [
@@ -1958,7 +1958,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "ssl_client",
     "version": "1.37.0-r32",
     "licenses": [
@@ -1967,7 +1967,7 @@
   },
   {
     "image": "resolveops-frontend",
-    "digest": "sha256:54802f2215b84de804e25c14c5ce28351e301fb16ce18fbee4a08c5473d05c8d",
+    "digest": "sha256:134fb4fce3fee96c057312e63978ba4803818db95b2c1d38ee78690d3e7f2456",
     "name": "zlib",
     "version": "1.4-r0",
     "licenses": [

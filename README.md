@@ -2,6 +2,8 @@
 
 **React | TypeScript | Java | Spring Boot | PostgreSQL | Redis | Docker**
 
+[![Verify ResolveOps](https://github.com/MasterBlasterMedia/ResolveOps/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MasterBlasterMedia/ResolveOps/actions/workflows/ci.yml)
+
 ![ResolveOps wordmark](docs/brand/wordmark.svg)
 
 **A working enterprise service desk, with the engineering behind it open for inspection.**
@@ -33,7 +35,7 @@ Target: **v1.0.0**, local candidate **v1.0.0-rc.1**. Source publication was appr
 | Security scans | Zero detected HIGH/CRITICAL findings across four runtime images; npm audit zero vulnerabilities |
 | Recovery | Empty-volume initialization, database outage/recovery, restart persistence, Windows and Linux-script restore verified |
 
-The [final review](docs/qa/FINAL_RELEASE_REVIEW.md), [performance assessment](docs/qa/PERFORMANCE_ASSESSMENT.md), and [security assessment](docs/security/RELEASE_ASSESSMENT.md) explain scope and remaining risks. These are local results, not remote CI badges or claims of exhaustive correctness.
+The [final review](docs/qa/FINAL_RELEASE_REVIEW.md), [performance assessment](docs/qa/PERFORMANCE_ASSESSMENT.md), and [security assessment](docs/security/RELEASE_ASSESSMENT.md) explain scope and remaining risks. The same test counts, clean Linux builds, backup/restore, and security checks also passed in [GitHub Actions](https://github.com/MasterBlasterMedia/ResolveOps/actions/runs/48681082862). Coverage and performance figures retain the scope recorded in the reports; passing tests do not imply exhaustive correctness.
 
 ## Run it
 
@@ -141,7 +143,7 @@ npm run e2e
 
 On Windows use `backend\mvnw.cmd` or `scripts/test.ps1`. Backend integration tests create isolated containers. Browser tests require the Compose application and a private `ADMIN_PASSWORD` in `.env` or the process environment. They intentionally create synthetic records. JaCoCo enforces at least 80% overall backend line coverage. The [engineering report](docs/qa/ENGINEERING_REPORT.md) records actual executed results and limitations; configured CI is not represented as a completed GitHub run.
 
-CI compiles and tests Java, validates Flyway on a new database, checks frontend types/lint/tests, runs all three browser engines and accessibility checks, builds images, scans dependencies/containers/secrets, and verifies backup restoration. Only a `v*` tag with all checks passing can reach the protected `release` environment and publish GHCR images. Configure required reviewers for that environment before enabling release tags.
+CI compiles and tests Java, validates Flyway on a new database, checks frontend types/lint/tests, runs all three browser engines and accessibility checks, builds images, scans dependencies/containers/secrets, and verifies backup restoration. Only a `v*` tag with all checks passing can reach the protected `release` environment and publish GHCR images. The release environment requires owner approval with administrator bypass disabled. Container distribution remains gated by the license review.
 
 ## Screenshots
 

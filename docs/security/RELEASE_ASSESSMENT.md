@@ -47,6 +47,6 @@ The [final review](../qa/FINAL_RELEASE_REVIEW.md) records final scan counts and 
 4. Redis is a private, ephemeral dependency without persistence in this deployment. Restart signs visitors out and resets quotas/cache; data remains in PostgreSQL. Managed Redis authentication/TLS settings require provider integration.
 5. Audit rows are application-protected, not tamper-proof against a database administrator. Correlation IDs are not yet integrated into structured logging/MDC.
 6. Recovery is administrator-mediated; there is no email verification, MFA/SSO, malware-scanned attachment pipeline, or external security assessment.
-7. GitHub branch/release protections and CI can be verified only after approved publication. Container distribution also has a [license/notice gate](../deployment/LICENSING.md).
+7. After approved source publication, the active main-branch ruleset blocks force pushes and deletion. The `release` environment requires owner review with administrator bypass disabled; private vulnerability reporting and secret push protection are enabled. CI outcomes are recorded in the [final review](../qa/FINAL_RELEASE_REVIEW.md). Container distribution still has a [license/notice gate](../deployment/LICENSING.md).
 
 Re-scan immediately before any public release. A zero scanner result only describes the checked artifacts and known database at the scan time.

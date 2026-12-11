@@ -9,6 +9,8 @@ Reviewed December 10, 2026 against the installed lockfile, packaged release-cand
 - [Frontend attribution notices](FRONTEND_NOTICES.txt): original top-level LICENSE/NOTICE/COPYING files from installed runtime packages, served at `/project-docs/THIRD_PARTY_NOTICES.txt`. Entries lacking a top-level notice explicitly say so.
 - [Runtime image inventory](CONTAINER_LICENSES.json): OS and Java package license declarations extracted from Trivy image analysis. Identifiers are metadata, not a legal compatibility certification or proof that every required notice is packaged.
 
+The frontend inventory was refreshed after the publication build fix to Nginx `1.30.9-r0` (18 packages; 294 entries across all images). Recorded digests identify the inspected local snapshots; rebuilding documentation changes an image digest without necessarily changing its dependency set. Capture fresh release SBOMs for the exact distributed images.
+
 The pinned React, MUI, Emotion, TanStack Query, React Hook Form, Recharts, and Zod metadata declares permissive licenses. Development tools retain their own terms even though they are absent from runtime images. Preserve required attribution when redistributing dependencies.
 
 The Java inventory includes Apache-2.0, MIT, BSD/EDL, and components offering EPL or other alternatives. Hibernate ORM in this release is 7.x, whose upstream license is Apache-2.0; do not apply older ORM licensing assumptions. [Hibernate license policy](https://hibernate.org/community/license/).
