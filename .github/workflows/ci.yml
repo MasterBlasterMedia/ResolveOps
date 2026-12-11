@@ -20,7 +20,7 @@ jobs:
       - name: Unit, integration, migration and coverage checks
         working-directory: backend
         run: sh mvnw -B clean verify
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: backend-results
@@ -65,7 +65,7 @@ jobs:
           for image in resolveops-backend resolveops-frontend resolveops-postgres resolveops-redis; do
             docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/ aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 "$image"
           done
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with: {name: browser-results, path: frontend/playwright-report}
       - run: docker compose down --volumes
